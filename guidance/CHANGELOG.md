@@ -3621,3 +3621,85 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+118 watching`
     - `-117 watching`
     - `+118 watching`
+
+## 2026-11-29
+
+- **Anthropic / Claude / Claude Code best practices** — changed (225,349 -> 225,649 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/best-practices
+    - `-When you exit an unnamed worktree session, Claude Code removes a worktree it created with git if there’s nothing in it. For a named session, or one with changes, it asks what to do.`
+    - `+When you exit an unnamed worktree session, Claude Code can remove a worktree it created with git if git status is clean and there are no new commits. Otherwise, or if you named the session with -n or`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (192,036 -> 192,032 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+- **Anthropic / Claude / Claude Code skills** — changed (484,383 -> 484,864 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/skills
+    - `-Claude Code syncs only in a session that signs in with your claude.ai account and fetches feature flags from Anthropic . It doesn’t sync in these sessions:`
+    - `-A session that doesn’t use a sign-in stored by /login , such as one that authenticates with an API key, or one where ANTHROPIC_AUTH_TOKEN , CLAUDE_CODE_OAUTH_TOKEN , or an apiKeyHelper script supplie`
+    - `-A session that doesn’t fetch feature flags, such as one on Amazon Bedrock or one where you set CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`
+    - `+To sync without CLAUDE_CODE_SYNC_SKILLS , a terminal session must fetch feature flags and have a claude.ai /login . That automatic sync is off when a profile or federation credential ranks above your`
+    - `+A session with only CLAUDE_CODE_OAUTH_TOKEN and no account in ~/.claude.json , or with no claude.ai credential, such as one with only an API key`
+    - `+A Claude apps gateway session, one on a third-party provider such as Amazon Bedrock, or one where you set CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,730 -> 208,730 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+- **Anthropic / Claude / Claude Code settings** — changed (202,722 -> 202,722 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (325,741 -> 325,501 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-Scaffold a new plugin at ~/.claude/skills/<name>/ . Unless your administrator has blocked skills-directory plugins , it loads in your next session as <name>@skills-dir with no install step.`
+    - `+Scaffold a new plugin at ~/.claude/skills/<name>/ . Unless your administrator has blocked skills-directory plugins , it loads in your next session as <name>@skills-dir .`
+    - `-An Advice block in the output of claude plugin validate means a plugin’s README has no line that installs the plugin from a marketplace, and it gives you a line to add. Advice isn’t an error or a war`
+    - `+An Advice block in the output of claude plugin validate means a plugin’s README has no line that installs the plugin from a marketplace, and it gives you a line to add. Advice isn’t an error or a war`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (636,191 -> 636,025 chars; last seen 2026-11-28) — https://code.claude.com/docs/en/mcp
+    - `-MCP servers aren’t specific to Claude Code, so a server’s setup instructions may be written for Claude Desktop, Cursor, or another MCP client and give no claude mcp add command. To add the server any`
+    - `+MCP servers aren’t specific to Claude Code, so a server’s setup instructions may be written for Claude Desktop, Cursor, or another MCP client and give no claude mcp add command. To add the server, lo`
+    - `-These flags only apply to HTTP and SSE transports. They have no effect on stdio servers`
+    - `+These flags only apply to HTTP and SSE transports`
+    - `-CLAUDE_CODE_OAUTH_TOKEN holds a token from claude setup-token , which can only make model requests`
+    - `+CLAUDE_CODE_OAUTH_TOKEN holds a token from claude setup-token`
+- **Web scraping and search for agents / Firecrawl docs** — changed (176,143 -> 176,143 chars; last seen 2026-11-28) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","colors":{"primary":"#000","light":"#fff","dark":"#000"},"logo":{"light":"https://mintcdn.com/firecra`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"The context API for AI agents. Search the web, scrape any page, and interact with it th`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","colors":{"primary":"#000","light":"#fff","dark":"#000"},"logo":{"light":"https://mintcdn.com/firecra`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"The context API for AI agents. Search the web, scrape any page, and interact with it th`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (19,897 -> 19,897 chars; last seen 2026-11-28) — https://github.com/firecrawl/firecrawl
+    - `-Issues 147 ( 147 )`
+    - `-Pull requests 696 ( 696 )`
+    - `+Issues 149 ( 149 )`
+    - `+Pull requests 698 ( 698 )`
+    - `-Fork 11.2k ( 11.2k )`
+    - `-Star 212k ( 212k ) You must be signed in to star a repository`
+- **Web scraping and search for agents / Exa docs** — changed (361,278 -> 361,274 chars; last seen 2026-11-28) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Exa privacy policy (query use)** — changed (15,383 -> 15,392 chars; last seen 2026-11-28) — https://exa.ai/privacy
+    - `+Exapedia`
+- **Web scraping and search for agents / Tavily docs** — changed (121,646 -> 121,642 chars; last seen 2026-11-28) — https://docs.tavily.com/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,502 -> 23,502 chars; last seen 2026-11-28) — https://github.com/unclecode/crawl4ai
+    - `-Issues 58 ( 58 )`
+    - `-Pull requests 306 ( 306 )`
+    - `+Issues 61 ( 61 )`
+    - `+Pull requests 309 ( 309 )`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,423 -> 4,423 chars; last seen 2026-11-28) — https://github.com/Wan-Video
+    - `-18,993`
+    - `-Apache-2.0`
+    - `-2,562`
+    - `+19,017`
+    - `+Apache-2.0`
+    - `+2,573`
