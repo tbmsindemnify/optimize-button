@@ -20,6 +20,7 @@ The labs' guidance (see `guidance/provider-guidance.md`) converges on one idea: 
 - Point at the exact file, page, record, or number. "Look at X" beats "you know my project."
 - Load only the skill/tool the job needs. Every tool definition left plugged in is tokens on every turn.
 - When context is missing, ask the one question that unblocks the task instead of guessing.
+- 2026-12-01: OpenAI shut down `/v1/prompts` and reusable prompt objects on 2026-11-30 (retired); store production prompts in application code. The Evals prompt optimizer and Agent Builder were retired the same day. Sources: https://platform.openai.com/docs/guides/prompt-engineering and https://developers.openai.com/api/docs/deprecations
 
 ## Compaction
 - When a thread is long or stale: summarize goal, decisions, constraints, exact paths, open defects, verification evidence; drop the chatter. Claude: `/compact <focus>`. Codex: `/compact`.

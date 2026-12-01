@@ -7,49 +7,49 @@
   },
   "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
     "checked": "2026-12-01",
-    "sha256": "a5069c0094932db95eb945b263f77475edaf71550bd054dc42335704b6815784",
-    "snapshot": "guidance/snapshots/2026-11-30/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
+    "sha256": "8268cecf808196ad07a7bc5c49531614657778a5755103f0c65bdacfa8c77293",
+    "snapshot": "guidance/snapshots/2026-12-01/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
     "title": "Building agents: when to fold subagents into the main loop"
   },
   "https://code.claude.com/docs/en/best-practices": {
     "checked": "2026-12-01",
-    "sha256": "927ddb0e2cfb261152fba58f22561b8f916d835c6b3468637d4c0fb5ab89869d",
+    "sha256": "75aef2e6a6e5eecba7c13694883939342f8dc49fc02eed77626a9ecef2be7d6c",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-best-practices.txt",
     "title": "Claude Code best practices"
   },
   "https://code.claude.com/docs/en/commands": {
     "checked": "2026-12-01",
-    "sha256": "9e48bb4810a09f0dcd6bd7e12553db42486e45f4cc085aef2d4da90305a991c8",
+    "sha256": "a44c9fe9a156aba76a95de251f708a87543b1f4cf97218fe28bc10ee8ae62b82",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-commands.txt",
     "title": "Claude Code commands (incl. /compact)"
   },
   "https://code.claude.com/docs/en/costs": {
     "checked": "2026-12-01",
-    "sha256": "1e1137c54ec6ea69be071569a3a2e4c207f8da0fa9caa260f80ac2d88fd8c102",
+    "sha256": "b5e0237cf477766958c0d4272acf8c1a6bfd15bf2561635984a73806ea672669",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-costs.txt",
     "title": "Claude Code costs and context"
   },
   "https://code.claude.com/docs/en/mcp": {
     "checked": "2026-12-01",
-    "sha256": "6343bc9094c982ddaaf83465f4488f2d1b4b2d60fae3e621f4ce22d76d11c2c6",
+    "sha256": "1d0ad2806432f6cd2d72e381d05b4fbf487fa0692debe623df5ff5c34c48ede1",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-mcp.txt",
     "title": "Claude Code MCP"
   },
   "https://code.claude.com/docs/en/plugins/cli-reference": {
     "checked": "2026-12-01",
-    "sha256": "10f6c7d38bc1e64078db78738826b895584e241971aff59a5b8e147ed1f6ac92",
+    "sha256": "b526ebed26c6b96e2f2400cab2f2f5bd7486ed6aff429d451856875471bd37bc",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-plugins-cli-reference.txt",
     "title": "Claude Code plugins CLI"
   },
   "https://code.claude.com/docs/en/settings": {
     "checked": "2026-12-01",
-    "sha256": "6944ce0575bcbe3ecd59c2408d4c51b7e2a666d61904d8ee7306bfd842dd1c6b",
+    "sha256": "553318a532768a6ccc444ead38a3db29d9540dfcb825975d61c439504fcf718d",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-settings.txt",
     "title": "Claude Code settings"
   },
   "https://code.claude.com/docs/en/skills": {
     "checked": "2026-12-01",
-    "sha256": "814233c109cf1d967aa03091b95c9bf5b6f7097aa6c2cb3f32050269bf300d26",
+    "sha256": "0e49c047c247a1df175e0097eb9919e6783b3b5155def74e545649d10c05bf32",
     "snapshot": "guidance/snapshots/2026-12-01/code-claude-com-docs-en-skills.txt",
     "title": "Claude Code skills"
   },
@@ -97,13 +97,13 @@
   },
   "https://github.com/Wan-Video": {
     "checked": "2026-12-01",
-    "sha256": "0c4b3adc9776911efdf85205271fb749422dbc18f326f54b300e9afcb766d98d",
+    "sha256": "b6682603e70ed9363aea027be321cbd863cd722c6a916599083a183dcd206740",
     "snapshot": "guidance/snapshots/2026-12-01/github-com-Wan-Video.txt",
     "title": "Wan (Alibaba) GitHub"
   },
   "https://github.com/firecrawl/firecrawl": {
     "checked": "2026-12-01",
-    "sha256": "9bcd8acbb411a9ff8da7befb4b86ef57ae5d1efcbcc3b571c895db079c5c21e6",
+    "sha256": "7ff4aa36cb3b6542fc12cd91a9f033ed402b8723484d3a1704b49a49538ff6b2",
     "snapshot": "guidance/snapshots/2026-12-01/github-com-firecrawl-firecrawl.txt",
     "title": "Firecrawl GitHub"
   },
