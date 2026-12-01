@@ -63,8 +63,8 @@ firecrawl
 firecrawl
 Repository navigation
 Code
-Issues 153 ( 153 )
-Pull requests 700 ( 700 )
+Issues 154 ( 154 )
+Pull requests 704 ( 704 )
 Discussions
 Actions
 Projects

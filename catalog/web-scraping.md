@@ -14,4 +14,6 @@ Checked 2026-10-24. The refresh job watches the official docs in `guidance/sourc
 
 Pairing that works: **Exa finds, Firecrawl reads.** Exa returns the five pages that match what you meant; Firecrawl turns each into clean text; the model gets exactly the pages that matter, with the source attached to every fact.
 
+- 2026-12-01: Firecrawl's docs now describe two surfaces behind one API key: the web (search, read a page, act on it) and Alexandria, hosted data providers for company filings, court records, research papers and more, which return structured records with a link to the source. Search accepts `sources=["web", "alexandria"]`; discover a data tool and check its inputs and price before running it. The landing page now says Firecrawl respects robots.txt and no longer lists proxies or anti-bot handling. Source: https://docs.firecrawl.dev/
+
 Rule the button enforces: the question can leave the building, the file cannot. Searches go out; client files, PII and internal strategy never go into a search query or a hosted scraper.

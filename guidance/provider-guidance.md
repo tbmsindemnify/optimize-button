@@ -4,7 +4,7 @@ These rules come from the labs' own published pages (sources listed under each s
 
 ---
 
-# Provider guidance reviewed 2026-10-24
+# Provider guidance reviewed 2026-12-01
 
 These are dated implementation principles, not a promise that every installed model or extension is available. The Optimize button loads separate policy records from `optimizer_providers.py` and passes them to BOTH Ollama and EXO. Model-specific effort defaults are not guessed.
 
@@ -38,6 +38,11 @@ Sources:
 - https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
 
 Installed Claude Code 2.1.309 supports `/compact [instructions]`. Project-local skill/plugin changes affect other panes in that project; MCP toggles are also project scoped. `--settings` is session-scoped at launch; `--plugin-dir` adds a plugin for one launch. `/reload-plugins` does not turn shared settings into pane-only settings. Prepared overrides use `skillOverrides` and `enabledPlugins`, without changing provider files or permissions. Plugin-provided skills cannot independently be switched off through the standalone skill override.
+
+- 2026-12-01 — `claude mcp add --web <name> <https:// address>` adds a remote MCP server as a connector on the claude.ai account; the Claude Code configuration does not change. It needs Claude Code v2.1.330 or later and a claude.ai login on a Pro, Max or Ultra plan, and on Team or Enterprise plans it stops with `--web isn't available yet`. To set a scope, headers or OAuth options, use `claude mcp add --transport http` instead. [MCP](https://code.claude.com/docs/en/mcp)
+- 2026-12-01 — On some accounts Claude checks in on a background command that stops producing output while the user is away from the terminal, and each check-in is a turn that sends the full context. To end the check-ins, stop the command from `/tasks`, or send any message to end them and keep the command running. [Costs](https://code.claude.com/docs/en/costs)
+- 2026-12-01 — A skill replaces a bundled skill of the same name unless Claude Code reserves that name, but the bundled alias still runs the bundled skill: a project `doctor` skill replaces `/doctor`, and `/checkup` still runs the bundled one. To confirm your skill loaded, look for it in `/skills`, which omits bundled skills. [Skills](https://code.claude.com/docs/en/skills)
+- 2026-12-01 — The skills page example now quotes the script path in both places, `allowed-tools: Bash("${CLAUDE_SKILL_DIR}/scripts/render.sh" *)` and the command in the skill body. The `allowed-tools` rule has to match the exact command the body tells Claude to run for the script to run without a prompt. [Skills](https://code.claude.com/docs/en/skills)
 
 ## Observable implementation limits
 

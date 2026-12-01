@@ -3961,3 +3961,46 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+11.6k stars`
     - `-11.5k stars`
     - `+11.6k stars`
+
+## 2026-12-01
+
+- **Anthropic / Claude / Claude Code best practices** — changed (225,242 -> 225,242 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code costs and context** — changed (192,754 -> 192,758 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code skills** — changed (398,427 -> 398,427 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,327 -> 208,327 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code settings** — changed (201,351 -> 201,351 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (324,974 -> 324,974 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code MCP** — changed (635,622 -> 661,447 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/mcp
+    - `-Use MCP servers from claude.ai How connectors reach Claude Code`
+    - `+Use MCP servers from claude.ai Add a connector from your terminal`
+    - `+Messages from claude mcp add --web`
+    - `+How connectors reach Claude Code`
+    - `-Add servers at claude.ai/customize/connectors . On Team and Enterprise plans, only admins can add servers.`
+    - `+Add servers at claude.ai/customize/connectors . On Team and Enterprise plans, an Owner can add servers for the organization. To start from your terminal, see Add a connector from your terminal .`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,404 -> 24,036 chars; last seen 2026-12-01) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,537 -> 20,537 chars; last seen 2026-12-01) — https://github.com/firecrawl/firecrawl
+    - `-Issues 153 ( 153 )`
+    - `-Pull requests 700 ( 700 )`
+    - `+Issues 154 ( 154 )`
+    - `+Pull requests 704 ( 704 )`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,425 -> 4,425 chars; last seen 2026-12-01) — https://github.com/Wan-Video
+    - `-19,069`
+    - `+19,073`

@@ -151,7 +151,7 @@ Public
 Wan: Open and Advanced Large-Scale Video Generative Models
 Wan-Video/Wan2.2's past year of commit activity
 Python
-19,069
+19,073
 Apache-2.0
 2,584
 305
