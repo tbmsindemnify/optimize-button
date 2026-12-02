@@ -4,7 +4,7 @@ These rules come from the labs' own published pages (sources listed under each s
 
 ---
 
-# Provider guidance reviewed 2026-10-24
+# Provider guidance reviewed 2026-12-02
 
 These are dated implementation principles, not a promise that every installed model or extension is available. The Optimize button loads separate policy records from `optimizer_providers.py` and passes them to BOTH Ollama and EXO. Model-specific effort defaults are not guessed.
 
@@ -38,6 +38,11 @@ Sources:
 - https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
 
 Installed Claude Code 2.1.309 supports `/compact [instructions]`. Project-local skill/plugin changes affect other panes in that project; MCP toggles are also project scoped. `--settings` is session-scoped at launch; `--plugin-dir` adds a plugin for one launch. `/reload-plugins` does not turn shared settings into pane-only settings. Prepared overrides use `skillOverrides` and `enabledPlugins`, without changing provider files or permissions. Plugin-provided skills cannot independently be switched off through the standalone skill override.
+
+- 2026-12-02 — `claude mcp add --web <name> <https:// address>` now works on Team and Enterprise plans from Claude Code v2.1.332 (v2.1.330 on Pro, Max and Ultra). It adds the server as a connector on the claude.ai account and leaves the Claude Code configuration unchanged. On Team or Enterprise the organization has to have added the connector: if the command stops, connect it at claude.ai/customize/connectors or ask an Owner to add it, then run the command again. To set a scope, headers or OAuth options, use `claude mcp add --transport http`. [MCP](https://code.claude.com/docs/en/mcp)
+- 2026-12-02 — Write a skill's `paths` patterns relative to the primary working directory, not Claude's current directory, and only files inside that directory activate the skill. Claude's current directory is used instead when a subagent works on the files, outside a Git repository, or after Claude runs `cd` into an added directory, nested repository or worktree. For a sibling git worktree, start Claude Code there or move the session with `/cd`. [Skills](https://code.claude.com/docs/en/skills)
+- 2026-12-02 — A skill's `disallowed-tools` restriction lasts through the turn that invokes the skill: in the main conversation it clears when the user sends a message after that turn ends, not on the next message of any kind. [Skills](https://code.claude.com/docs/en/skills)
+- 2026-12-02 — Claude runs a skill named `verify` or `simplify` right before each commit (Claude Code v2.1.286 or later) only when the skill, or a `.claude/commands/` file with the same name, loads from the enterprise, personal or project location. The page no longer counts skills from additional directories; bundled skills, plugin skills and claude.ai account skills still don't count. [Skills](https://code.claude.com/docs/en/skills)
 
 ## Observable implementation limits
 
