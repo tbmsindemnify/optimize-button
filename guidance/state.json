@@ -7,8 +7,8 @@
   },
   "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
     "checked": "2026-12-03",
-    "sha256": "a5069c0094932db95eb945b263f77475edaf71550bd054dc42335704b6815784",
-    "snapshot": "guidance/snapshots/2026-11-30/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
+    "sha256": "8268cecf808196ad07a7bc5c49531614657778a5755103f0c65bdacfa8c77293",
+    "snapshot": "guidance/snapshots/2026-12-03/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
     "title": "Building agents: when to fold subagents into the main loop"
   },
   "https://code.claude.com/docs/en/best-practices": {

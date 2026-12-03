@@ -4110,3 +4110,13 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Direct preference optimization`
     - `-Ruby SDK 1.0 removes client.videos , its types, and the /v1/videos Batch`
     - `-endpoint option. See the`
+
+## 2026-12-03
+
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,404 -> 24,036 chars; last seen 2026-12-03) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.`
