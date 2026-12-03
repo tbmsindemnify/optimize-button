@@ -4,7 +4,7 @@ These rules come from the labs' own published pages (sources listed under each s
 
 ---
 
-# Provider guidance reviewed 2026-10-24
+# Provider guidance reviewed 2026-12-03
 
 These are dated implementation principles, not a promise that every installed model or extension is available. The Optimize button loads separate policy records from `optimizer_providers.py` and passes them to BOTH Ollama and EXO. Model-specific effort defaults are not guessed.
 
@@ -38,6 +38,10 @@ Sources:
 - https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
 
 Installed Claude Code 2.1.309 supports `/compact [instructions]`. Project-local skill/plugin changes affect other panes in that project; MCP toggles are also project scoped. `--settings` is session-scoped at launch; `--plugin-dir` adds a plugin for one launch. `/reload-plugins` does not turn shared settings into pane-only settings. Prepared overrides use `skillOverrides` and `enabledPlugins`, without changing provider files or permissions. Plugin-provided skills cannot independently be switched off through the standalone skill override.
+
+- 2026-12-03 — A skill synced from claude.ai (`anthropic-skills:<name>`) can now run its `!` command lines in terminal, VS Code and cloud sessions under the usual permission checks; the page previously said terminal and VS Code sessions never ran them. `disableSkillShellExecution` now covers synced skills too and is the way to stop them (it also stops `!` commands in the user's own and plugin skills). The page adds that in a terminal or VS Code session a synced skill's `!` lines, `@` file references and `${CLAUDE_PROJECT_DIR}`/`${CLAUDE_SESSION_ID}` placeholders can also reach Claude as literal text, and that a synced skill's `allowed-tools` applies in terminal, VS Code and Agent SDK sessions on the user's machine. [Skills](https://code.claude.com/docs/en/skills)
+- 2026-12-03 — While the Claude Code sandbox is on, and until a restart after turning it off, nested skills (a `.claude/skills/` below the start directory) do not load when Claude works on files in their subdirectory. Start Claude Code in that subdirectory or run `/cd` with its path. [Skills](https://code.claude.com/docs/en/skills)
+- 2026-12-03 — `/claude-api harness-audit` (Claude Code v2.1.335 or later) flags agent harness code written for older models, such as loop limits, subagents or context management, and proposes fixes as a diff; `/claude-api prompt-audit` remains the one for prompts, skills and tool descriptions. [Skills](https://code.claude.com/docs/en/skills)
 
 ## Observable implementation limits
 
