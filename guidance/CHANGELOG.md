@@ -3964,7 +3964,7 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
 
 ## 2026-12-03
 
-- **Anthropic / Claude / Claude Code best practices** — changed (225,242 -> 225,268 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/best-practices
+- **Anthropic / Claude / Claude Code best practices** — changed (225,242 -> 225,272 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/best-practices
     - `-Claude Code in Slack`
     - `-With this saved, asking Claude what’s in .env fails, through the Read tool and through cat .env alike.`
     - `+To check the deny rules, ask Claude to open .env with the Read tool. Claude Code blocks the call.`
@@ -3985,21 +3985,21 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+harness-audit Flag agent harness code written for older models, such as loop limits, subagents, or context management, and propose fixes as a diff v2.1.335 or later`
     - `+While the sandbox is on, and until you restart after turning it off, nested skills don’t load when Claude works on files in their subdirectory. To use them, start Claude Code in the subdirectory or r`
     - `-If a skill exists only in ~/.claude/skills/ on your machine, Claude Code reports that the skill was not found when a cloud scheduled task invokes it. This happens because each run starts as a fresh c`
-- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,327 -> 208,222 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/commands
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,327 -> 208,226 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/commands
     - `-Not every command appears for every user. Availability depends on your platform, plan, and environment. For example, /desktop only shows on macOS and x64 Windows when signed in with a Claude subscrip`
     - `+Not every command appears for every user. Availability depends on your platform, plan, and environment. For example, /upgrade doesn’t show on Enterprise plans.`
     - `+/access Open a read-only list of the verification programs your account is in, such as the Cyber Verification Program . Requires a Claude subscription and Claude Code v2.1.334 or later`
     - `-/artifact-capabilities Skill . Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download , including which ones your ac`
     - `-/artifact-diagramming Skill . Load diagramming guidance for Claude to follow in artifacts : when a diagram helps, what to draw, and how to write inline SVG that stays legible in light and dark themes`
     - `+/artifact-capabilities Skill . Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download , including which ones your ac`
-- **Anthropic / Claude / Claude Code settings** — changed (201,351 -> 200,088 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/settings
+- **Anthropic / Claude / Claude Code settings** — changed (201,351 -> 200,084 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/settings
     - `-Run /status inside Claude Code to see which settings sources are active. The Status tab includes a Setting sources line that lists each settings file Claude Code loaded for the current session, such `
     - `+Run /status inside Claude Code to see which settings sources are active. The Status tab includes a Setting sources line that lists the sources in use, such as User settings or Project local settings `
     - `+When managed settings are in effect, the managed settings entry shows in parentheses how they reached your machine.`
     - `-Managed settings : settings your organization deploys, by a managed-settings.json file, an MDM policy, or server-managed settings from the claude.ai console. Nothing in your own settings files or --s`
     - `-Command line : JSON you pass with --settings <file-or-json> when you start claude , for that session only; see Change a setting for one session . A key you set there overrides the same key in your pr`
     - `+Managed settings : what your organization deploys through a managed-settings.json file, an MDM policy, or server-managed settings . Nothing in your own settings files or --settings overrides a manage`
-- **Anthropic / Claude / Claude Code plugins CLI** — changed (324,974 -> 326,487 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/plugins/cli-reference
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (324,974 -> 326,491 chars; last seen 2026-12-01) — https://code.claude.com/docs/en/plugins/cli-reference
     - `+mcpServerNamespace string The <plugin-name> part of each plugin:<plugin-name>:<server-name> server name . Present with the mcpServers field. Requires Claude Code v2.1.335 or later`
     - `+requiredByOrganization boolean Present and true for a synced plugin that your organization requires . Requires Claude Code v2.1.335 or later`
     - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
@@ -4017,13 +4017,6 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Authors & acknowledgements`
     - `-Acknowledgements`
     - `+Acknowledgments`
-- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,404 -> 24,036 chars; last seen 2026-12-01) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
-    - `+More from Claude`
-    - `+Capabilities`
-    - `+Extensions`
-    - `+Models`
-    - `+Product announcement`
-    - `+Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.`
 - **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-01) — https://www.anthropic.com/engineering
     - `-39 posts`
     - `+40 posts`
@@ -4063,6 +4056,11 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Direct preference optimization`
     - `+Health alerts`
     - `+Widget origin migration`
+- **Web scraping and search for agents / Firecrawl docs** — changed (201,556 -> 201,589 chars; last seen 2026-12-01) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
 - **Web scraping and search for agents / Firecrawl GitHub** — changed (20,537 -> 20,537 chars; last seen 2026-12-01) — https://github.com/firecrawl/firecrawl
     - `-Issues 153 ( 153 )`
     - `-Pull requests 700 ( 700 )`
@@ -4112,3 +4110,13 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Direct preference optimization`
     - `-Ruby SDK 1.0 removes client.videos , its types, and the /v1/videos Batch`
     - `-endpoint option. See the`
+
+## 2026-12-03
+
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,404 -> 24,036 chars; last seen 2026-12-03) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.`

@@ -13,43 +13,43 @@
   },
   "https://code.claude.com/docs/en/best-practices": {
     "checked": "2026-12-03",
-    "sha256": "4d2f7c358103974086a8e45b643c7d7a0d4d8f688398d612b506e9e42cb32f31",
+    "sha256": "5cf26ef4a75f4791b1baebf355e2c0f480c617c82d59cfda835a571a7fc3ff6d",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-best-practices.txt",
     "title": "Claude Code best practices"
   },
   "https://code.claude.com/docs/en/commands": {
     "checked": "2026-12-03",
-    "sha256": "57862ee41ca90d669a4300fe471ae2d4a8c3b03adf29cd815f17a1c5dc1500cc",
+    "sha256": "18c27c62af80d5fa3c0dd11403c1d4b05d0b37e922cb92730f039edcd97b21c9",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-commands.txt",
     "title": "Claude Code commands (incl. /compact)"
   },
   "https://code.claude.com/docs/en/costs": {
     "checked": "2026-12-03",
-    "sha256": "d44f8b0ef50ce7ff7d9ed20865ccb93aa7891f9bd4b5cf24708df49930fc9dfe",
+    "sha256": "50143ba23d6f88bb5803c3a10d260417e43c6c1128aaf257d29cabef243074cf",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-costs.txt",
     "title": "Claude Code costs and context"
   },
   "https://code.claude.com/docs/en/mcp": {
     "checked": "2026-12-03",
-    "sha256": "d8ab66c09ff2d16b61463a7a0139cbf9e6fc8aa57e00d3a7ff13cb6933db833f",
+    "sha256": "4bf567483c43e996205db46bca190cadafc1f6b7fc383872ba5663d1799f5bca",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-mcp.txt",
     "title": "Claude Code MCP"
   },
   "https://code.claude.com/docs/en/plugins/cli-reference": {
     "checked": "2026-12-03",
-    "sha256": "5427661a68f991c203576c6b2dcde3ea9ee429d34cd64c637a288fa625dda6a9",
+    "sha256": "2e041b6dcfa16362f4a9a70d3114e2537dfee30fee3bbae34a5a2ed9c08ed264",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-plugins-cli-reference.txt",
     "title": "Claude Code plugins CLI"
   },
   "https://code.claude.com/docs/en/settings": {
     "checked": "2026-12-03",
-    "sha256": "fb3a11af7ccc52c12910588cd74b018be5572fa432c2698783c88e43da817ff0",
+    "sha256": "5684fcfd79b4047d49f56e85ea258b2e19ed83633108799320feae39e57593af",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-settings.txt",
     "title": "Claude Code settings"
   },
   "https://code.claude.com/docs/en/skills": {
     "checked": "2026-12-03",
-    "sha256": "8d991bdbdfacc4e3c6666b619f9679b3407621f0b0a39966c28eb0de27cc92b1",
+    "sha256": "58a1c34ba637e98a24a808f688f86fcae2414caa3fec963c387587d14cbb29af",
     "snapshot": "guidance/snapshots/2026-12-03/code-claude-com-docs-en-skills.txt",
     "title": "Claude Code skills"
   },
@@ -73,8 +73,8 @@
   },
   "https://docs.firecrawl.dev/": {
     "checked": "2026-12-03",
-    "sha256": "e46b58dd677fe9ab1a7c89938aafa56553597ecfc85e6fc87e4f4cf9c9c1e7fc",
-    "snapshot": "guidance/snapshots/2026-12-01/docs-firecrawl-dev.txt",
+    "sha256": "e9082444e4a48e527be6120d26d616b8c3c0e1f237865540cdadcaff5c8bfb21",
+    "snapshot": "guidance/snapshots/2026-12-03/docs-firecrawl-dev.txt",
     "title": "Firecrawl docs"
   },
   "https://docs.tavily.com/": {
@@ -97,7 +97,7 @@
   },
   "https://github.com/Wan-Video": {
     "checked": "2026-12-03",
-    "sha256": "092416bc1099d74f71ce087bf334a20e937d584453a84932fedca7e7d02e2615",
+    "sha256": "2e8f350ba7c63883d7333aa01e79f9d9d5a45990043495c0c5bab6c58e992d82",
     "snapshot": "guidance/snapshots/2026-12-03/github-com-Wan-Video.txt",
     "title": "Wan (Alibaba) GitHub"
   },
