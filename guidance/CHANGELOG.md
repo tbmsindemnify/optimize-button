@@ -4110,3 +4110,163 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Direct preference optimization`
     - `-Ruby SDK 1.0 removes client.videos , its types, and the /v1/videos Batch`
     - `-endpoint option. See the`
+
+## 2026-12-04
+
+- **Anthropic / Claude / Claude Code best practices** — changed (225,272 -> 225,252 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/best-practices
+    - `-Computer use (preview)`
+    - `+Computer use`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (192,896 -> 192,892 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+- **Anthropic / Claude / Claude Code skills** — changed (399,815 -> 399,815 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,226 -> 208,226 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+- **Anthropic / Claude / Claude Code settings** — changed (200,084 -> 200,088 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (326,491 -> 326,487 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (664,943 -> 666,191 chars; last seen 2026-12-03) — https://code.claude.com/docs/en/mcp
+    - `-enabledMcpServers : an opt-in list for built-in servers that default to off, such as computer-use . Claude Code connects to a default-off server only when you list it here.`
+    - `+enabledMcpServers : an opt-in list for built-in servers that default to off, such as computer-use . To turn on computer-use , see Enable computer use .`
+    - `-For the cloud, see MCP tasks in cloud sessions and claude.ai chats . Elsewhere, a tool call becomes an MCP task only when it meets all of these conditions:`
+    - `+For the cloud, see MCP tasks in cloud sessions and claude.ai chats . Elsewhere, a tool call can become an MCP task only when it meets all of these conditions, and the server still decides on each cal`
+    - `+For a tool whose tools/list entry names an MCP App view to all clients, calls from a claude.ai chat’s main conversation omit the extension too. To answer those calls, finish the work and return the t`
+    - `-taskId Required. At most 128 printable ASCII characters with no spaces, or Claude gets a tool error beginning MCP server "<name>" returned a malformed task handle for tool "<tool>" . Keep the ID answ`
+- **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-03) — https://www.anthropic.com/engineering
+    - `-40 posts`
+    - `+41 posts`
+    - `-40 posts`
+    - `+41 posts`
+- **OpenAI / Codex / Codex best practices** — changed (26,789 -> 26,891 chars; last seen 2026-12-03) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / Codex prompting** — changed (32,942 -> 33,044 chars; last seen 2026-12-03) — https://learn.chatgpt.com/docs/prompting
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / Codex: build skills** — changed (22,239 -> 22,341 chars; last seen 2026-12-03) — https://learn.chatgpt.com/docs/build-skills
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / Codex app-server** — changed (135,062 -> 135,164 chars; last seen 2026-12-03) — https://learn.chatgpt.com/docs/app-server
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (39,700 -> 39,762 chars; last seen 2026-12-03) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (19,529 -> 19,631 chars; last seen 2026-12-03) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (53,836 -> 53,947 chars; last seen 2026-12-03) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (19,567 -> 19,669 chars; last seen 2026-12-03) — https://developers.openai.com/blog
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `+Home`
+    - `+Training`
+- **Web scraping and search for agents / Firecrawl docs** — changed (201,589 -> 201,728 chars; last seen 2026-12-03) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,537 -> 20,555 chars; last seen 2026-12-03) — https://github.com/firecrawl/firecrawl
+    - `-Team`
+    - `+Small and medium teams`
+    - `-Issues 162 ( 162 )`
+    - `-Pull requests 711 ( 711 )`
+    - `+Issues 167 ( 167 )`
+    - `+Pull requests 708 ( 708 )`
+- **Web scraping and search for agents / Exa docs** — changed (361,471 -> 361,465 chars; last seen 2026-12-03) — https://docs.exa.ai/
+    - `-Managing Your Team`
+    - `+Team Management`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (121,272 -> 121,493 chars; last seen 2026-12-03) — https://docs.tavily.com/
+    - `+Snapshot`
+    - `+Snapshot (Private Beta)`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,502 -> 23,520 chars; last seen 2026-12-03) — https://github.com/unclecode/crawl4ai
+    - `-Team`
+    - `+Small and medium teams`
+    - `-Issues 62 ( 62 )`
+    - `-Pull requests 321 ( 321 )`
+    - `+Issues 64 ( 64 )`
+    - `+Pull requests 323 ( 323 )`
+- **Web scraping and search for agents / Jina Reader** — changed (32,801 -> 32,835 chars; last seen 2026-12-03) — https://jina.ai/reader/
+    - `+Billing region`
+    - `+arrow_drop_down`
+- **Video generation / Runway** — changed (4,085 -> 4,139 chars; last seen 2026-12-03) — https://runwayml.com/
+    - `+AI Video Generator`
+    - `+AI Video Editor`
+    - `+AI Image Generator`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,425 -> 4,443 chars; last seen 2026-12-03) — https://github.com/Wan-Video
+    - `-Team`
+    - `+Small and medium teams`
+    - `-19.1k`
+    - `+19.2k`
+    - `-4.1k`
+    - `+4.2k`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,567 -> 30,678 chars; last seen 2026-12-03) — https://platform.openai.com/docs/guides/video-generation
+    - `+Training`
+    - `+Build practical skills with guided API training`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+    - `-Overview Models Agents Tools Audio & voice Production API reference`
+    - `+Overview Models Agents Tools Audio & voice Production Training API reference`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,415 -> 20,433 chars; last seen 2026-12-03) — https://github.com/Lightricks/LTX-Video
+    - `-Team`
+    - `+Small and medium teams`
