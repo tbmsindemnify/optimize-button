@@ -101,13 +101,13 @@ Wan-Dancer
 Wan-Dancer
 Public
 Python
-455
+456
 53
 Wan-Animate-2
 Wan-Animate-2
 Public
 Python
-396
+397
 48
 Wan-skills
 Wan-skills
@@ -115,7 +115,7 @@ Public
 AI Agent Skills for Wan — Enable your AI Agent to easily leverage Wan's AIGC capabilities.
 Python
 81
-27
+28
 diffusers
 diffusers
 Public
@@ -151,17 +151,17 @@ Public
 Wan: Open and Advanced Large-Scale Video Generative Models
 Wan-Video/Wan2.2's past year of commit activity
 Python
-19,359
+19,424
 Apache-2.0
-2,639
-313
+2,646
+316
 53
 Updated Sep 21, 2026
 Wan-Animate-2
 Public
 Wan-Video/Wan-Animate-2's past year of commit activity
 Python
-396
+397
 Apache-2.0
 48
 6
@@ -171,7 +171,7 @@ Wan-Dancer
 Public
 Wan-Video/Wan-Dancer's past year of commit activity
 Python
-455
+456
 Apache-2.0
 53
 0
@@ -193,9 +193,9 @@ Public
 Wan: Open and Advanced Large-Scale Video Generative Models
 Wan-Video/Wan2.1's past year of commit activity
 Python
-17,582
+17,593
 Apache-2.0
-4,183
+4,195
 359
 42
 Updated Mar 5, 2026

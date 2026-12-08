@@ -64,7 +64,7 @@ crawl4ai
 Repository navigation
 Code
 Issues 64 ( 64 )
-Pull requests 334 ( 334 )
+Pull requests 337 ( 337 )
 Discussions
 Actions
 Projects
@@ -76,7 +76,7 @@ Public
 Sponsor
 Notifications You must be signed in to change notification settings
 Fork 9.3k ( 9.3k )
-Star 88.6k ( 88.6k ) You must be signed in to star a repository
+Star 88.7k ( 88.7k ) You must be signed in to star a repository
 About
 Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 crawl4ai.com/signin/?ref=github-about
@@ -93,9 +93,9 @@ Security policy
 Security policy
 Activity
 Stars
-88.6k stars
+88.7k stars
 Watchers
-424 watching
+426 watching
 Forks
 9.3k forks
 Report repository
@@ -559,9 +559,9 @@ Security policy
 Security policy
 Activity
 Stars
-88.6k stars
+88.7k stars
 Watchers
-424 watching
+426 watching
 Forks
 9.3k forks
 Report repository

@@ -63,8 +63,8 @@ firecrawl
 firecrawl
 Repository navigation
 Code
-Issues 172 ( 172 )
-Pull requests 742 ( 742 )
+Issues 173 ( 173 )
+Pull requests 748 ( 748 )
 Discussions
 Actions
 Projects
@@ -74,7 +74,7 @@ More items
 firecrawl
 Public
 Notifications You must be signed in to change notification settings
-Fork 11.6k ( 11.6k )
+Fork 11.5k ( 11.5k )
 Star 218k ( 218k ) You must be signed in to star a repository
 About
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
@@ -89,11 +89,11 @@ Contributing
 Activity
 Custom properties
 Stars
-218.0k stars
+218.4k stars
 Watchers
-535 watching
+534 watching
 Forks
-11.6k forks
+11.5k forks
 Report repository
 main
 Branches Tags
@@ -101,8 +101,8 @@ Go to file
 Code Open more actions menu
 Latest commit
 History
-7,064 Commits
-7,064 Commits
+7,072 Commits
+7,072 Commits
 Folders and files
 Name Name Last commit message
 Last commit date
@@ -501,11 +501,11 @@ Contributing
 Activity
 Custom properties
 Stars
-218.0k stars
+218.4k stars
 Watchers
-535 watching
+534 watching
 Forks
-11.6k forks
+11.5k forks
 Report repository
 Releases
 Packages
