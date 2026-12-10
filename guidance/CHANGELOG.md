@@ -4705,3 +4705,124 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Apache-2.0`
 - **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,781 -> 30,790 chars; last seen 2026-12-08) — https://platform.openai.com/docs/guides/video-generation
     - `+Overview`
+
+## 2026-12-10
+
+- **Anthropic / Claude / Claude Code best practices** — changed (225,352 -> 226,336 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (193,170 -> 193,781 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/costs
+    - `-Sonnet handles most coding tasks well and costs less than Opus. Reserve Opus for complex architectural decisions or multi-step reasoning. Use /model to switch models mid-session, or set a default in `
+    - `+Start with Opus for most coding and other complex, multi-step work, and switch to Sonnet, which costs less than Opus, for lighter, well-scoped tasks. Use /model to switch models mid-session, or set a`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+- **Anthropic / Claude / Claude Code skills** — changed (399,949 -> 401,447 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/skills
+    - `-To sync without CLAUDE_CODE_SYNC_SKILLS , a terminal session must fetch feature flags and have a claude.ai /login . That automatic sync is off when a profile or federation credential ranks above your`
+    - `+To sync skills without CLAUDE_CODE_SYNC_SKILLS , a terminal session needs both of these:`
+    - `+A /login sign-in with your claude.ai account`
+    - `+Feature-flag fetching . If you set only DISABLE_TELEMETRY or DO_NOT_TRACK , which turn fetching off, you can still sync on v2.1.341 or later. You can’t sync if you also point ANTHROPIC_BASE_URL at a `
+    - `+Without CLAUDE_CODE_SYNC_SKILLS , a terminal session doesn’t sync skills when a profile or federation credential ranks above your login or you set ANTHROPIC_AUTH_TOKEN , CLAUDE_CODE_OAUTH_TOKEN , or `
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (208,500 -> 209,087 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+- **Anthropic / Claude / Claude Code settings** — changed (201,178 -> 201,765 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (327,348 -> 328,046 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-/plugin install <plugin> i Opens the plugin’s details in the Discover tab. With name@marketplace , opens them in that marketplace’s list`
+    - `-/plugin install <git address> i Installs the repository’s plugin at user scope when you type the command . With several plugins in the repository, lists their names instead. If you pass a path or pas`
+    - `-/plugin install <plugin> --marketplace <source> i Adds the marketplace at <source> when you haven’t added it yet, asking you to confirm first, then opens the plugin’s details. See Add a marketplace a`
+    - `+/plugin install <plugin> i With name alone, opens the plugin’s details in the Discover tab. If you type name@marketplace , the plugin installs at user scope on v2.1.339 or later`
+    - `+/plugin install <git address> i Installs the repository’s plugin at user scope when you type the command . With several plugins in the repository, lists their names instead. If you pass a path, you s`
+    - `+/plugin install <plugin> --marketplace <source> i Adds the marketplace at <source> if you haven’t added it yet, then installs the plugin or opens its details. See Add a marketplace and install in one`
+- **Anthropic / Claude / Claude Code MCP** — changed (672,101 -> 673,765 chars; last seen 2026-12-08) — https://code.claude.com/docs/en/mcp
+    - `-Claude Code couldn't check the claude.ai connector directory The command continues. The link the command prints opens the custom connector form, even for a listed server. Check the name and address b`
+    - `+Claude Code couldn't check the claude.ai connector directory The command continues. The command prints a link that opens the custom connector form, even for a server listed in the directory. Check th`
+    - `-Custom connectors, while your Enterprise organization keeps the Skill and plugin security scanning setting on in Organization settings > Plugins & skills > Policy . In the newer layout, the setting i`
+    - `+Custom connectors, while your Enterprise organization keeps security scanning turned on in the Policy tab or page of Organization settings . The setting is named Plugin security scanning or Skill and`
+    - `-You can use MCP skills in a terminal, including in JetBrains IDEs, and in local sessions you start in the Desktop app. In the VS Code extension, they’re rolling out and turn on without a setting. Whe`
+    - `+You can use MCP skills in a terminal, including in JetBrains IDEs, and in local sessions you start in the Desktop app. In the VS Code extension, they’re rolling out and turn on without a setting.`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,304 -> 24,072 chars; last seen 2026-12-08) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.`
+- **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-08) — https://www.anthropic.com/engineering
+    - `-24 posts`
+    - `+25 posts`
+    - `-24 posts`
+    - `+25 posts`
+- **OpenAI / Codex / Codex best practices** — changed (27,003 -> 27,011 chars; last seen 2026-12-08) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `+Dev box`
+- **OpenAI / Codex / Codex prompting** — changed (33,156 -> 33,164 chars; last seen 2026-12-08) — https://learn.chatgpt.com/docs/prompting
+    - `+Dev box`
+- **OpenAI / Codex / Codex: build skills** — changed (22,453 -> 22,469 chars; last seen 2026-12-08) — https://learn.chatgpt.com/docs/build-skills
+    - `+Dev box`
+    - `+Dev box`
+- **OpenAI / Codex / Codex app-server** — changed (135,276 -> 135,292 chars; last seen 2026-12-08) — https://learn.chatgpt.com/docs/app-server
+    - `+Dev box`
+    - `+Dev box`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (39,874 -> 39,882 chars; last seen 2026-12-08) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `+Dev box`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (19,743 -> 19,751 chars; last seen 2026-12-08) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `+Dev box`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (54,059 -> 54,067 chars; last seen 2026-12-08) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `+Dev box`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (19,781 -> 19,789 chars; last seen 2026-12-08) — https://developers.openai.com/blog
+    - `+Dev box`
+- **Web scraping and search for agents / Firecrawl docs** — changed (201,869 -> 202,143 chars; last seen 2026-12-08) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-08) — https://github.com/firecrawl/firecrawl
+    - `-Pull requests 748 ( 748 )`
+    - `+Pull requests 745 ( 745 )`
+    - `-Star 218k ( 218k ) You must be signed in to star a repository`
+    - `+Star 219k ( 219k ) You must be signed in to star a repository`
+    - `-218.4k stars`
+    - `+218.7k stars`
+- **Web scraping and search for agents / Exa docs** — changed (361,489 -> 361,942 chars; last seen 2026-12-08) — https://docs.exa.ai/
+    - `+Assistant`
+    - `+Responses are generated using AI and may contain mistakes.`
+    - `+Suggestions`
+    - `+Help me set up the Exa MCP How do i get started with Exa Search? What is Exa Agent?`
+    - `-⌘ K`
+    - `+⌘ K Ask Assistant ⌘ I`
+- **Web scraping and search for agents / Exa privacy policy (query use)** — changed (17,945 -> 18,003 chars; last seen 2026-12-08) — https://exa.ai/privacy
+    - `-Exa Decisions Live Q&A New: Exa Decisions, powered by Jev. Live Q&A with TypeSafe: Register here`
+    - `+Exa raises $500M Series D Exa raises $500M Series D to go beyond the web Read more`
+    - `-Imagine a world with perfect search Imagine a world with perfect search Press Enter to search`
+    - `-Imagine a world with perfect search Imagine a world with perfect search Press Enter to search`
+    - `+Imagine a world with perfect search Imagine a world with perfect search Imagine a world with perfect search Press Enter to search`
+    - `+Imagine a world with perfect search Imagine a world with perfect search Imagine a world with perfect search Press Enter to search`
+- **Web scraping and search for agents / Tavily docs** — changed (122,022 -> 122,157 chars; last seen 2026-12-08) — https://docs.tavily.com/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-08) — https://github.com/unclecode/crawl4ai
+    - `-Issues 64 ( 64 )`
+    - `-Pull requests 337 ( 337 )`
+    - `+Issues 65 ( 65 )`
+    - `+Pull requests 342 ( 342 )`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,443 -> 4,443 chars; last seen 2026-12-08) — https://github.com/Wan-Video
+    - `-19.4k`
+    - `-2.6k`
+    - `+19.5k`
+    - `+2.7k`
+    - `-19,424`
+    - `-Apache-2.0`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,790 -> 30,798 chars; last seen 2026-12-08) — https://platform.openai.com/docs/guides/video-generation
+    - `+Dev box`
