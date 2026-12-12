@@ -4963,3 +4963,160 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+11.7k stars`
     - `-11.6k stars`
     - `+11.7k stars`
+
+## 2026-12-12
+
+- **Anthropic / Claude / Claude Code best practices** — changed (227,853 -> 228,041 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/best-practices
+    - `-For an OS-level limit on filesystem or network access, turn on the sandbox with /sandbox in a session. It confines Claude’s shell commands on macOS, Linux, and WSL2 and picks up your Read deny rules `
+    - `+For an OS-level limit on filesystem or network access, turn on the sandbox with /sandbox in a session. It limits Claude’s shell commands on macOS, Linux, and WSL2 and picks up your Read deny rules an`
+    - `-When auto mode blocks an action, you get a notification and the action shows up under Recently blocked in /permissions , where you can approve the action so Claude may retry . After three blocks in a`
+    - `+When auto mode blocks an action, the action shows up under Recently blocked in /permissions , where you can approve the action so Claude may retry . After three blocks in a row (or twenty in total), `
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (194,498 -> 194,852 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/costs
+    - `+Require Bash sandboxing`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+- **Anthropic / Claude / Claude Code skills** — changed (402,037 -> 399,606 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/skills
+    - `+Turn off skill sync`
+    - `-The sync never delays startup, because Claude waits for a skill’s download only when it invokes that skill. A short non-interactive run can therefore finish before a newly added skill downloads, in w`
+    - `+A short non-interactive run can finish before a newly added skill downloads, in which case a later session downloads it. To make a non-interactive run download your skills and wait for the list befor`
+    - `-Skills that an earlier session synced stay on disk. Claude Code loads them in later sessions signed in to the same account, even when it can’t reach claude.ai.`
+    - `-To stop syncing on a machine, set syncClaudeAiSkills to false in your user settings. Claude Code stops downloading, and the next time it starts it moves the skills it already synced to ~/.claude/skil`
+    - `-If your organization turns Skills off on claude.ai, Claude Code removes the downloaded skills and they stop loading. The removed skills move to ~/.claude/skills/.trash/ , where you can recover the fi`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (209,932 -> 210,306 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/commands
+    - `+/changelog Browse and search the release notes for each version. Requires Claude Code v2.1.345 or later. Alias: /release-notes`
+    - `-/code-review [low|medium|high|xhigh|max|ultra] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path] Skill . Review the current diff, or a PR number, branch, or path you pass, for corr`
+    - `+/code-review [low|medium|high|xhigh|max|ultra] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path] Skill . Review the current diff, or a PR number, branch, or path you pass, for corr`
+    - `+/eval-builder [question] Skill . Test /code-review on your repository’s past bugs and tune REVIEW.md from the results, or test a Claude Approvals custom classifier . Requires a Claude subscription si`
+    - `-/release-notes View the changelog in an interactive version picker. Select a specific version to see its release notes, or choose to show all versions. The notes appear in your transcript without ent`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code settings** — changed (202,610 -> 203,125 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/settings
+    - `-Bash sandbox`
+    - `+Bash sandboxing`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (328,895 -> 329,092 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (674,096 -> 671,456 chars; last seen 2026-12-11) — https://code.claude.com/docs/en/mcp
+    - `-In an interactive session : /mcp shows the server as pending while Claude Code reconnects. After five failed attempts, Claude Code marks the server as failed, or as needing authentication when the se`
+    - `-MCP server "<name>" disconnected · still retrying · open /mcp to reconnect now : Claude Code can keep retrying the server for up to about a day. In /mcp , the failed server shows as retrying . You ca`
+    - `-MCP server "<name>" disconnected · open /mcp to reconnect : Claude Code isn’t retrying the server in the background. Reconnect it from /mcp .`
+    - `+In an interactive session : /mcp shows the server as pending while Claude Code reconnects. After five failed attempts, Claude Code marks the server as failed, or as needing authentication when the se`
+    - `+If /mcp shows the failed server as retrying , you can wait. Claude Code can keep retrying for up to about a day. To stop the retries, disable the server for the project from /mcp .`
+    - `-MCP tasks can work in the VS Code extension and in local desktop app sessions. In both, you need Claude Code v2.1.331 or later and a session that fetches feature flags .`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (24,077 -> 23,418 chars; last seen 2026-12-11) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `-More from Claude`
+    - `-Capabilities`
+    - `-Extensions`
+    - `-Models`
+    - `-Product announcement`
+    - `-Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **OpenAI / Codex / Codex best practices** — changed (27,049 -> 27,166 chars; last seen 2026-12-11) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / Codex prompting** — changed (33,202 -> 33,381 chars; last seen 2026-12-11) — https://learn.chatgpt.com/docs/prompting
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / Codex: build skills** — changed (22,507 -> 22,624 chars; last seen 2026-12-11) — https://learn.chatgpt.com/docs/build-skills
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / Codex app-server** — changed (135,330 -> 135,447 chars; last seen 2026-12-11) — https://learn.chatgpt.com/docs/app-server
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (39,920 -> 40,037 chars; last seen 2026-12-11) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (19,789 -> 19,922 chars; last seen 2026-12-11) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (54,105 -> 53,675 chars; last seen 2026-12-11) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (19,827 -> 20,198 chars; last seen 2026-12-11) — https://developers.openai.com/blog
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
+- **Web scraping and search for agents / Firecrawl docs** — changed (184,128 -> 203,084 chars; last seen 2026-12-11) — https://docs.firecrawl.dev/
+    - `-query= "firecrawl" ,`
+    - `-limit=3,`
+    - `-print(results)`
+    - `+query = "firecrawl" ,`
+    - `+limit = 3 ,`
+    - `+print (results)`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-11) — https://github.com/firecrawl/firecrawl
+    - `-Issues 174 ( 174 )`
+    - `+Issues 176 ( 176 )`
+    - `-Fork 11.5k ( 11.5k )`
+    - `-Star 219k ( 219k ) You must be signed in to star a repository`
+    - `+Fork 11.6k ( 11.6k )`
+    - `+Star 220k ( 220k ) You must be signed in to star a repository`
+- **Web scraping and search for agents / Exa docs** — changed (362,763 -> 362,895 chars; last seen 2026-12-11) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (123,310 -> 123,310 chars; last seen 2026-12-11) — https://docs.tavily.com/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-11) — https://github.com/unclecode/crawl4ai
+    - `-Pull requests 343 ( 343 )`
+    - `+Pull requests 345 ( 345 )`
+    - `-Star 88.8k ( 88.8k ) You must be signed in to star a repository`
+    - `+Star 88.9k ( 88.9k ) You must be signed in to star a repository`
+    - `-88.8k stars`
+    - `+88.9k stars`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,443 -> 4,845 chars; last seen 2026-12-11) — https://github.com/Wan-Video
+    - `-19.5k`
+    - `+19.6k`
+    - `+Uh oh!`
+    - `+There was an error while loading. Please reload this page .`
+    - `-19,531`
+    - `-Apache-2.0`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,836 -> 31,014 chars; last seen 2026-12-11) — https://platform.openai.com/docs/guides/video-generation
+    - `-Using GPT-6.2`
+    - `+Using GPT-6.3`
+    - `+Persistent reasoning`
+    - `+Audio understanding`
+    - `+Video understanding`
+    - `+Video understanding`
