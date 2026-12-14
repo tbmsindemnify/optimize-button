@@ -5190,3 +5190,43 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Apache-2.0`
     - `-2,678`
     - `-320`
+
+## 2026-12-14
+
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,418 -> 24,114 chars; last seen 2026-12-13) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,084 -> 203,084 chars; last seen 2026-12-13) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-13) — https://github.com/firecrawl/firecrawl
+    - `-Issues 176 ( 176 )`
+    - `-Pull requests 750 ( 750 )`
+    - `+Issues 175 ( 175 )`
+    - `+Pull requests 745 ( 745 )`
+    - `-219.8k stars`
+    - `+220.1k stars`
+- **Web scraping and search for agents / Exa docs** — changed (362,895 -> 362,895 chars; last seen 2026-12-13) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,516 chars; last seen 2026-12-13) — https://github.com/unclecode/crawl4ai
+    - `-Issues 65 ( 65 )`
+    - `-Pull requests 345 ( 345 )`
+    - `+Issues 64 ( 64 )`
+    - `+Pull requests 349 ( 349 )`
+    - `-Star 88.9k ( 88.9k ) You must be signed in to star a repository`
+    - `+Star 89k ( 89k ) You must be signed in to star a repository`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,845 -> 4,845 chars; last seen 2026-12-13) — https://github.com/Wan-Video
+    - `-19.7k`
+    - `+19.8k`
+    - `-19,658`
+    - `-Apache-2.0`
+    - `-2,706`
+    - `-321`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-13) — https://github.com/Lightricks/LTX-Video
+    - `-Pull requests 15 ( 15 )`
+    - `+Pull requests 16 ( 16 )`
