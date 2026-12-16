@@ -5397,3 +5397,137 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `-Get started with Work`
     - `+Get started with ChatGPT`
     - `+Use ChatGPT for work`
+
+## 2026-12-16
+
+- **Anthropic / Claude / Claude Code best practices** — changed (228,174 -> 228,337 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (194,890 -> 193,711 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/costs
+    - `-The Session block in /usage shows API token usage and is intended for API users. Claude Pro, Max, and Ultra subscribers have usage included in their subscription, so the session cost figure isn’t rel`
+    - `+The Session block in /usage shows API token usage and is intended for API users. On Pro, Max, and Ultra, the Estimated cost figure isn’t your bill. For how usage credits are billed, see Manage usage `
+    - `-Loops : a row for each of the heaviest /loop or other session-scoped scheduled tasks that ran recently, ordered by total tokens, with a count of the rest. Requires Claude Code v2.1.242 or later.`
+    - `+Loops : a row for each of the heaviest /loop or other session-scoped scheduled tasks that ran recently in terminal sessions, ordered by total tokens, with a count of the rest. Requires Claude Code v2`
+    - `-When the request for your plan limits fails, most often because the usage endpoint is rate limited, /usage shows the last usage bars it loaded on this machine within the past 60 minutes, along with a`
+    - `+When the request for your plan limits fails, most often because the usage endpoint is rate limited, /usage shows a note about the failure and any usage bars it already has. If you see the Showing las`
+- **Anthropic / Claude / Claude Code skills** — changed (399,539 -> 394,483 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/skills
+    - `-Any of the above and the short name of a skill synced from your claude.ai account The other skill or command. The synced skill is then listed and runs only under its full name. See When a synced skil`
+    - `+Any of the above and a skill synced from your claude.ai account See When a synced skill name matches another command`
+    - `-In your terminal, Claude Code syncs those skills in sessions where you sign in with your claude.ai account. When the session starts, Claude Code downloads your account’s skills into ~/.claude/skills/`
+    - `-The checks run less often while the session is idle:`
+    - `-While you or Claude work in the session : a check runs about every 10 minutes.`
+    - `-While the session is idle : a check runs about every 40 minutes. When you type in the session again, Claude Code checks within a few minutes if the last check was more than 10 minutes ago.`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (211,679 -> 212,343 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/commands
+    - `-During a task. /plan switches into plan mode before a large change. /model and /effort adjust which model you’re using and how much reasoning it applies. When the conversation gets long, /context sho`
+    - `+During a task. /plan has Claude write a plan before a large change. /model and /effort adjust which model you’re using and how much reasoning it applies. When the conversation gets long, /context sho`
+    - `+/buddy From December 15 through January 3 UTC, hatch or pick a virtual pet that sits beside the message box. Requires a Pro, Max, or Ultra plan. In the terminal, use Claude Code v2.1.347 or later and`
+    - `-/code-review [low|medium|high|xhigh|max|ultra] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path] Skill . Review the current diff, or a PR number, branch, or path you pass, for corr`
+    - `+/code-review [low|medium|high|xhigh|max|ultra] [--fix] [--comment] [--include-nits] [--include-pre-existing] [--max-findings n|all|default] [pr#|branch|path] Skill . Review the current diff, or a PR `
+    - `-/plan [description] Enter plan mode directly from the prompt. Pass an optional description to enter plan mode and immediately start with that task, for example /plan fix the auth bug`
+- **Anthropic / Claude / Claude Code settings** — changed (203,258 -> 203,306 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/settings
+    - `-Before v2.1.211, Claude Code kept the file in the starting directory. It still reads a file an earlier version left there alongside the root file; where both set the same key, the root’s value applie`
+    - `+Before v2.1.211, Claude Code kept the file in the starting directory. It still reads a file an earlier version left there alongside the root file. If both files set the same single-value key, such as`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (329,225 -> 329,025 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (676,576 -> 681,076 chars; last seen 2026-12-15) — https://code.claude.com/docs/en/mcp
+    - `+Subscribe to events from an MCP server`
+    - `-WebSocket servers hold a persistent bidirectional connection, which suits remote MCP servers that push events to Claude unprompted. Use HTTP instead when your server only responds to requests, since `
+    - `+WebSocket servers hold a persistent bidirectional connection. Use HTTP instead if you need OAuth, the claude mcp add --transport flag, or MCP events .`
+    - `-claude mcp add-json events-server \`
+    - `+claude mcp add-json socket-server \`
+    - `-Sends MCP OAuth credentials only to a token endpoint served over HTTPS or at localhost , 127.0.0.1 , or ::1 . Sign-in fails for a server whose token endpoint is plain http:// anywhere else, such as a`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,392 -> 24,148 chars; last seen 2026-12-15) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-15) — https://www.anthropic.com/engineering
+    - `-30 posts`
+    - `+32 posts`
+    - `-30 posts`
+    - `+32 posts`
+- **OpenAI / Codex / Codex best practices** — changed (27,325 -> 27,352 chars; last seen 2026-12-15) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / Codex prompting** — changed (33,474 -> 33,501 chars; last seen 2026-12-15) — https://learn.chatgpt.com/docs/prompting
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / Codex: build skills** — changed (23,444 -> 23,471 chars; last seen 2026-12-15) — https://learn.chatgpt.com/docs/build-skills
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / Codex app-server** — changed (133,240 -> 133,267 chars; last seen 2026-12-15) — https://learn.chatgpt.com/docs/app-server
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (40,121 -> 40,148 chars; last seen 2026-12-15) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (20,088 -> 20,115 chars; last seen 2026-12-15) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (51,794 -> 51,825 chars; last seen 2026-12-15) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `+Tokenizer`
+    - `+Plugin analytics`
+    - `-model: "gpt-5.5" ,`
+    - `+model: "gpt-6.2-sol" ,`
+    - `-model="gpt-5.5",`
+    - `+model="gpt-6.2-sol",`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (20,524 -> 20,551 chars; last seen 2026-12-15) — https://developers.openai.com/blog
+    - `+Tokenizer`
+    - `+Plugin analytics`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,280 -> 203,005 chars; last seen 2026-12-15) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-15) — https://github.com/firecrawl/firecrawl
+    - `-Issues 177 ( 177 )`
+    - `-Pull requests 745 ( 745 )`
+    - `+Issues 191 ( 191 )`
+    - `+Pull requests 770 ( 770 )`
+    - `-220.5k stars`
+    - `+220.8k stars`
+- **Web scraping and search for agents / Exa docs** — changed (363,038 -> 362,757 chars; last seen 2026-12-15) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (91,258 -> 91,401 chars; last seen 2026-12-15) — https://docs.tavily.com/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,516 -> 23,516 chars; last seen 2026-12-15) — https://github.com/unclecode/crawl4ai
+    - `-Issues 65 ( 65 )`
+    - `-Pull requests 349 ( 349 )`
+    - `+Issues 69 ( 69 )`
+    - `+Pull requests 356 ( 356 )`
+    - `-423 watching`
+    - `+422 watching`
+- **Web scraping and search for agents / Jina Reader** — changed (32,835 -> 32,842 chars; last seen 2026-12-15) — https://jina.ai/reader/
+    - `-Reranker`
+    - `+Rank & Decision`
+- **Video generation / Kling AI** — changed (7,304 -> 7,293 chars; last seen 2026-12-15) — https://klingai.com/
+    - `-About Us Affiliate Program Terms of Use Privacy Policy Contact Us support@kling.ai`
+    - `+About Us Affiliate Program Terms & Policies Contact Us support@kling.ai`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,843 -> 4,843 chars; last seen 2026-12-15) — https://github.com/Wan-Video
+    - `-19,959`
+    - `-Apache-2.0`
+    - `-2,780`
+    - `+20,026`
+    - `+Apache-2.0`
+    - `+2,804`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,989 -> 31,026 chars; last seen 2026-12-15) — https://platform.openai.com/docs/guides/video-generation
+    - `+Tokenizer`
+    - `+Plugin analytics`
+    - `+Tokenizer`
