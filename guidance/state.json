@@ -7,49 +7,49 @@
   },
   "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
     "checked": "2026-12-16",
-    "sha256": "99540c1db14ff9e6601debd5da4d44280a8681db9a08c0e9cc73670df7448439",
+    "sha256": "5d81af819fda9b45a67107310fdadf6ccddc01b104e137702023ded68f06e41d",
     "snapshot": "guidance/snapshots/2026-12-16/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
     "title": "Building agents: when to fold subagents into the main loop"
   },
   "https://code.claude.com/docs/en/best-practices": {
     "checked": "2026-12-16",
-    "sha256": "ef045df61731b60d7ae18adaf3d4ec0bcacae61571b9006a845ff62fe4a5ec69",
+    "sha256": "3f42a90bfdb56ee9de5fb59c76ab0af253e1ee0ef0aacc2822d7fd8822e8d343",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-best-practices.txt",
     "title": "Claude Code best practices"
   },
   "https://code.claude.com/docs/en/commands": {
     "checked": "2026-12-16",
-    "sha256": "d7489374964011e4b6ab10fbf305bc3714a8225a44aa59d7fbb52079c16bb108",
+    "sha256": "e4a2c92bc4bfd2890819b541cbe904229aa1d783518870c022b9b04695b6fed7",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-commands.txt",
     "title": "Claude Code commands (incl. /compact)"
   },
   "https://code.claude.com/docs/en/costs": {
     "checked": "2026-12-16",
-    "sha256": "45ba5ec3cc4614cdaacfa0d4de4a02dd586ac70a6b9b95d230114038b538d26e",
+    "sha256": "ee50ed63c3c5dc5768471f69b691a04620c1186daf47962bcef0f4337eb67a05",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-costs.txt",
     "title": "Claude Code costs and context"
   },
   "https://code.claude.com/docs/en/mcp": {
     "checked": "2026-12-16",
-    "sha256": "d599344f189e91748644a321f97b5d7fbba0ce463e0aeb96bba5f4281557ec2d",
+    "sha256": "16375913711623e95f5d1458251fd35c084d1b3b60c9916b942019f3ed4d3658",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-mcp.txt",
     "title": "Claude Code MCP"
   },
   "https://code.claude.com/docs/en/plugins/cli-reference": {
     "checked": "2026-12-16",
-    "sha256": "9c16a1a2c2b3714f729e67524176af773a3a1e5229b140a1c112a5edb8f328df",
+    "sha256": "18bc0c67944523af78e16ed178bda812587a0215e2156fcdad999b649d2019d4",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-plugins-cli-reference.txt",
     "title": "Claude Code plugins CLI"
   },
   "https://code.claude.com/docs/en/settings": {
     "checked": "2026-12-16",
-    "sha256": "dd4037da2aef8550c6a074eeee0e568b242fae20f73c23f9cf955f96584f3c10",
+    "sha256": "5f0b6bcfac6e6934a5750e740cc86bff7d69668f3215dc9dba8a4b4506883aca",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-settings.txt",
     "title": "Claude Code settings"
   },
   "https://code.claude.com/docs/en/skills": {
     "checked": "2026-12-16",
-    "sha256": "a79890629356cc5702439c9dc92037873164c8e4ccbec63282b3c81ea2dd347e",
+    "sha256": "db23cafd90b808a532e33852eed1e118b64dd03e64c027bc830855e8723d3035",
     "snapshot": "guidance/snapshots/2026-12-16/code-claude-com-docs-en-skills.txt",
     "title": "Claude Code skills"
   },
@@ -67,19 +67,19 @@
   },
   "https://docs.exa.ai/": {
     "checked": "2026-12-16",
-    "sha256": "d7c031a5f8dca44afb450c7689d8d79e5872513a542ad33cd3446769ba2f8361",
+    "sha256": "8c6ae8f30b38c982113d12ad299f61cfccd61919e60f8ac83e13e022650211f7",
     "snapshot": "guidance/snapshots/2026-12-16/docs-exa-ai.txt",
     "title": "Exa docs"
   },
   "https://docs.firecrawl.dev/": {
     "checked": "2026-12-16",
-    "sha256": "a86bc096e05bcb7380cbd42cf671d3f1af1b58692de07bf90b89c212579eb195",
+    "sha256": "7fa3a7c80c022d24aee9abd1883b383e83af2c3f03316f51492c8edcae78323c",
     "snapshot": "guidance/snapshots/2026-12-16/docs-firecrawl-dev.txt",
     "title": "Firecrawl docs"
   },
   "https://docs.tavily.com/": {
     "checked": "2026-12-16",
-    "sha256": "4a92557a381eeee6bde4f94e02434bf49698b4e0be3ef0d722692bb8baf70d37",
+    "sha256": "fc6d90e82eadca5a9857fc427f3b1fb91bb653e6afd45ac72549b4f6a5e9a78f",
     "snapshot": "guidance/snapshots/2026-12-16/docs-tavily-com.txt",
     "title": "Tavily docs"
   },
@@ -97,19 +97,19 @@
   },
   "https://github.com/Wan-Video": {
     "checked": "2026-12-16",
-    "sha256": "07719c5c05b9c16f0e268a56e3e8f6e82c4981c9313c8cb63c620bc177bea56d",
+    "sha256": "7d69280690046f533b20d7d5d67c4afc2d9abbf51738e8bf343901cc7767165d",
     "snapshot": "guidance/snapshots/2026-12-16/github-com-Wan-Video.txt",
     "title": "Wan (Alibaba) GitHub"
   },
   "https://github.com/firecrawl/firecrawl": {
     "checked": "2026-12-16",
-    "sha256": "3a024e1640975d30c766c7bd50a9ca00c46fb3ce818ed09d385f54b3f541720f",
+    "sha256": "ac4712e14eff131f7d551212a5c04354d8c188f61428860371b1fdf811d641e3",
     "snapshot": "guidance/snapshots/2026-12-16/github-com-firecrawl-firecrawl.txt",
     "title": "Firecrawl GitHub"
   },
   "https://github.com/unclecode/crawl4ai": {
     "checked": "2026-12-16",
-    "sha256": "23146c352b224fb85980b63eb11607dec647761154f82677903af49e98bf0726",
+    "sha256": "3e74950142dd1d96d3b4fe1cd0191957a65b854f5fcd54f085ad1e36ed3db68e",
     "snapshot": "guidance/snapshots/2026-12-16/github-com-unclecode-crawl4ai.txt",
     "title": "Crawl4AI GitHub"
   },
@@ -157,8 +157,8 @@
   },
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview": {
     "checked": "2026-12-16",
-    "sha256": "dfd6a4a49521df1c04b422e613fea5de0ac582d85274db33546bcbd396442e15",
-    "snapshot": "guidance/snapshots/2026-11-18/platform-claude-com-docs-en-build-with-claude-prompt-engineering-overview.txt",
+    "sha256": "25e8b96ee1da575cc5147c367b7d85d6310de78396d2c7974cfe184fca74bdc1",
+    "snapshot": "guidance/snapshots/2026-12-16/platform-claude-com-docs-en-build-with-claude-prompt-engineering-overview.txt",
     "title": "Prompting best practices (Claude platform docs)"
   },
   "https://platform.openai.com/docs/guides/prompt-engineering": {

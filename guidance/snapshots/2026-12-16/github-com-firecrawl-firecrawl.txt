@@ -64,7 +64,7 @@ firecrawl
 Repository navigation
 Code
 Issues 191 ( 191 )
-Pull requests 770 ( 770 )
+Pull requests 777 ( 777 )
 Discussions
 Actions
 Projects
@@ -89,9 +89,9 @@ Contributing
 Activity
 Custom properties
 Stars
-220.8k stars
+221.1k stars
 Watchers
-540 watching
+538 watching
 Forks
 11.6k forks
 Report repository
@@ -101,8 +101,8 @@ Go to file
 Code Open more actions menu
 Latest commit
 History
-7,137 Commits
-7,137 Commits
+7,140 Commits
+7,140 Commits
 Folders and files
 Name Name Last commit message
 Last commit date
@@ -501,9 +501,9 @@ Contributing
 Activity
 Custom properties
 Stars
-220.8k stars
+221.1k stars
 Watchers
-540 watching
+538 watching
 Forks
 11.6k forks
 Report repository
