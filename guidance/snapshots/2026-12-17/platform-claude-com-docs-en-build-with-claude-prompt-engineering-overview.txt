@@ -1,0 +1,129 @@
+Prompt engineering overview - Claude Platform Docs
+Skip to content  Claude Platform Docs
+ Build with Claude Build
+ Administration Admin
+ Resources
+ API reference
+Start here
+Introduction Connect to the API
+Products
+Claude models Compare the models and choose one Messages API Direct access to the models Managed Agents Agents that run on managed infrastructure
+Latest models
+Claude Fable 5.2 For demanding reasoning and long-horizon agentic work Claude Opus 5.5 For long-running agentic coding and knowledge work Claude Sonnet 5.5 The best combination of speed and intelligence Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing
+Start here
+Administering Claude Connect to the Admin API
+Organization
+Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+Monitoring
+Usage and Cost Analytics API Rate Limits API Analytics APIs Spend Limits API Classify cost with project tags OpenTelemetry
+Data handling arrangements
+API and data retention Microsoft Foundry data handling Enterprise Frontier Safeguards
+Data & compliance
+Data residency Access Transparency Human Review Safety Cases Encryption keys (CMEK) Inference hooks Compliance API IP allowlisting (beta) IP allowlist API
+Overview All features Release notes Pricing
+SDKs
+Python TypeScript C# Go Java PHP Ruby Rust (beta)
+Additional tooling
+CLI Terraform provider Claude API skill
+Using the API
+Overview Beta headers Errors
+Build
+POST Create a message POST Create an agent POST Create a session
+Administration
+Compliance API Organization
+  Search ⌘ K Ctrl K
+ Log in
+Overview Features Release notes Pricing 
+Model cards Glossary
+Tooling 
+CLI 
+SDKs 
+Terraform provider 
+Claude API skill
+Guides and tutorials
+Prompt engineering guides Prompting best practices Context windows Common use cases 
+Best practices
+Define success and build evaluations Optimizing for cost and intelligence Reducing latency Reduce hallucinations Increase output consistency Mitigate jailbreaks Reduce prompt leak
+API credits for subscribers Authentication options Using the CLI Scripting and automation Manage resources as code Connect to a Managed Agents session Middleware Python TypeScript C# Go Java PHP Ruby Rust (beta) Apple Foundation Models OpenAI SDK compatibility Authentication Operations How the provider behaves Ticket routing Customer support agent Content moderation Legal summarization Commerce agent
+Resources
+Prompt engineering overview
+Learn when prompt engineering is the right solution, and find Claude prompting techniques and interactive tutorials.
+Before prompt engineering
+This guide assumes that you have:
+A clear definition of the success criteria for your use case
+Some ways to empirically test against those criteria
+A first draft prompt you want to improve
+If not, spend time establishing that first. See Define success criteria and build evaluations for tips and guidance.
+
+Prompt generator notebook 
+Don’t have a first draft prompt? Generate one with the metaprompt recipe from the Claude Cookbook.
+
+Prompting best practices
+For model-specific tuning guidance for Claude’s latest models, start here.
+When to prompt engineer
+This guide focuses on success criteria that are controllable through prompt engineering.
+Not every success criterion or failing eval is best solved by prompt engineering. For example, you can sometimes improve latency and cost more easily by choosing a different model.
+How to prompt engineer
+All prompting techniques (from clarity and examples to XML structuring, role prompting, thinking, and prompt chaining) are covered in Prompting best practices . That’s the living reference; start there.
+For general prompt engineering craft beyond Claude-specific techniques, see the blog post on best practices for prompt engineering .
+Prompt engineering tutorial
+If you’re an interactive learner, you can start with the interactive tutorials instead!
+
+GitHub prompting tutorial 
+An example-filled tutorial on prompt engineering fundamentals. It was written for Claude 3 models, so follow Prompting best practices where the two differ.
+
+Google Sheets prompting tutorial 
+A lighter-weight version of the prompt engineering tutorial, as an interactive spreadsheet.
+ Previous Claude API skill  Next Prompting best practices Was this page helpful?
+ 
+ Discuss with Claude Open as Markdown  Share page Link copied
+Before prompt engineering
+When to prompt engineer
+How to prompt engineer
+Prompt engineering tutorial
+Claude Platform Docs
+Solutions
+AI agents
+Code modernization
+Coding
+Customer support
+Financial services
+Government
+Higher education
+K-12 teachers
+Life sciences
+Partners
+Claude on AWS
+Claude on Google Cloud
+Company
+Anthropic
+Careers
+Economic Futures
+Research
+News
+Responsible Scaling Policy
+Security and compliance
+Transparency
+Learn
+Blog
+Courses
+Use cases
+Connectors
+Customer stories
+Engineering at Anthropic
+Events
+Powered by Claude
+Service partners
+Startups program
+Help and security
+Availability
+Status
+Support
+Discord
+Terms and policies
+Privacy policy
+Responsible disclosure policy
+Terms of service: Commercial
+Terms of service: Consumer
+Usage policy
+Log in

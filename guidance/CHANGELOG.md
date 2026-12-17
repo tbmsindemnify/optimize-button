@@ -5626,3 +5626,169 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+17.7k`
     - `-456`
     - `+457`
+
+## 2026-12-17
+
+- **Anthropic / Claude / Claude Code best practices** — changed (228,337 -> 279,263 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (193,711 -> 244,894 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/costs
+    - `-Usage credits let you keep working past your plan’s usage limit. To manage them, run /usage-credits after signing in with your claude.ai subscription through /login ; the command isn’t available with`
+    - `+Usage credits let you keep working past your plan’s usage limit. To manage them, run /usage-credits after signing in with your claude.ai subscription through /login . The command isn’t available with`
+    - `+In self-serve Enterprise organizations, Enterprise trials, and Enterprise organizations billed through AWS Marketplace, the command requires Claude Code v2.1.248 or later; earlier versions reject it `
+    - `+This table shows what the command does for each role:`
+    - `-On the Console’s Cost and Usage pages, No API key includes Claude Code usage from developers who signed in without an API key .`
+    - `-To see each person’s usage, with or without an API key, set Group by to User on either page. Usage that isn’t tied to a person, such as a service account’s, shows as No user . Grouping by user needs `
+- **Anthropic / Claude / Claude Code skills** — changed (394,730 -> 445,656 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (213,031 -> 264,640 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/commands
+    - `-/feedback [report] Send product feedback about Claude Code. Opens the same dialog as /bug , with the same consent step, sending rules, and mid-turn behavior. In sessions with Claude-drafted feedback `
+    - `+/feedback [report] Send product feedback about Claude Code. Opens the same dialog as /bug , with the same consent step, sending rules, and mid-turn behavior. For feedback drafts that Claude saved ear`
+    - `-/plan [open|description] Have Claude write a plan before it starts the work, in plan mode or a sidebar . Pass an optional description to start with that task, for example /plan fix the auth bug . To `
+    - `+/plan [open|description] Have Claude write a plan before it starts the work, in plan mode or a sidebar . Pass an optional description to start with that task, for example /plan fix the auth bug . To `
+    - `+/project [id|address|clear] [--save] Set the claude.ai Project for this session’s usage reports. Requires Claude Code v2.1.345 or later and feature-flag fetching . Available in beta on Enterprise pla`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code settings** — changed (203,306 -> 254,232 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (332,399 -> 383,305 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-errorDetails array of objects One object per errors entry, giving its diagnostic type and the names it refers to, such as the plugin, marketplace, server, or file. Requires Claude Code v2.1.268 or la`
+    - `+errorDetails array of objects One object per errors entry, giving its diagnostic type and the names it refers to, such as the plugin, marketplace, server, or file. Requires Claude Code v2.1.268 or la`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (680,793 -> 731,899 chars; last seen 2026-12-16) — https://code.claude.com/docs/en/mcp
+    - `-When a task asks you a question in a cloud session or chat, select Allow on the permission prompt, then answer in the form that opens. If the prompt is denied, or if the form closes before you answer`
+    - `+When a task asks you a question in a cloud session or claude.ai chat, select Allow if a permission prompt appears, then answer in the form that opens. If the prompt is denied or the form closes befor`
+    - `-Connector and plugin servers add a prefix, such as claude_ai_Docs:pdf for a connector named Docs, or plugin_my-plugin_docs:pdf for a docs server from my-plugin . In <server> , spaces and punctuation `
+    - `+Connector and plugin servers add a prefix, such as claude_ai_Docs:pdf in the terminal for a connector named Docs, or plugin_my-plugin_docs:pdf for a docs server from my-plugin . In <server> , spaces `
+    - `-Anthropic scans skills from some connectors, with exceptions and limitations . For these connectors, a version loads only after it passes the scan:`
+    - `+Anthropic scans skills from some connectors, with exceptions and limitations . For the following connectors, a skill version can load only after its scan finishes, and a version that fails the scan i`
+- **Anthropic / Claude / Prompting best practices (Claude platform docs)** — changed (3,682 -> 5,238 chars; last seen 2026-12-16) — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+    - `-Claude Platform Docs`
+    - `-Messages`
+    - `-Managed Agents`
+    - `-Admin`
+    - `-Resources  Best practices `
+    - `-Models & pricing`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,424 -> 24,876 chars; last seen 2026-12-16) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More from Claude`
+    - `+Capabilities`
+    - `+Extensions`
+    - `+Models`
+    - `+Product announcement`
+    - `+Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-16) — https://www.anthropic.com/engineering
+    - `-41 posts`
+    - `+40 posts`
+    - `-22 posts`
+    - `+23 posts`
+    - `-41 posts`
+    - `+40 posts`
+- **OpenAI / Codex / Codex best practices** — changed (27,352 -> 27,278 chars; last seen 2026-12-16) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / Codex prompting** — changed (33,501 -> 33,427 chars; last seen 2026-12-16) — https://learn.chatgpt.com/docs/prompting
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / Codex: build skills** — changed (23,471 -> 23,397 chars; last seen 2026-12-16) — https://learn.chatgpt.com/docs/build-skills
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / Codex app-server** — changed (133,267 -> 133,193 chars; last seen 2026-12-16) — https://learn.chatgpt.com/docs/app-server
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (40,148 -> 40,074 chars; last seen 2026-12-16) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (20,115 -> 20,041 chars; last seen 2026-12-16) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (51,825 -> 51,751 chars; last seen 2026-12-16) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (20,551 -> 20,477 chars; last seen 2026-12-16) — https://developers.openai.com/blog
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,281 -> 203,400 chars; last seen 2026-12-16) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-16) — https://github.com/firecrawl/firecrawl
+    - `-Issues 191 ( 191 )`
+    - `-Pull requests 777 ( 777 )`
+    - `+Issues 192 ( 192 )`
+    - `+Pull requests 807 ( 807 )`
+    - `-221.1k stars`
+    - `+221.3k stars`
+- **Web scraping and search for agents / Exa docs** — changed (362,787 -> 362,846 chars; last seen 2026-12-16) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-16) — https://github.com/unclecode/crawl4ai
+    - `-Issues 70 ( 70 )`
+    - `-Pull requests 354 ( 354 )`
+    - `+Issues 69 ( 69 )`
+    - `+Pull requests 356 ( 356 )`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,443 -> 4,443 chars; last seen 2026-12-16) — https://github.com/Wan-Video
+    - `-3.6k`
+    - `+3.7k`
+    - `-403`
+    - `+405`
+    - `-20,083`
+    - `-Apache-2.0`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (31,026 -> 30,856 chars; last seen 2026-12-16) — https://platform.openai.com/docs/guides/video-generation
+    - `-Fine-tuning Optimization cycle`
+    - `-Supervised fine-tuning`
+    - `-Vision fine-tuning`
+    - `-Best practices`
+    - `-Graders`
+    - `+Managed authorization`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-16) — https://github.com/Lightricks/LTX-Video
+    - `-Star 11.7k ( 11.7k ) You must be signed in to star a repository`
+    - `+Star 11.8k ( 11.8k ) You must be signed in to star a repository`
+    - `-11.7k stars`
+    - `+11.8k stars`
+    - `-118 watching`
+    - `+119 watching`
