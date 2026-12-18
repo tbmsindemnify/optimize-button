@@ -5792,3 +5792,122 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+11.8k stars`
     - `-118 watching`
     - `+119 watching`
+
+## 2026-12-18
+
+- **Anthropic / Claude / Claude Code best practices** — changed (279,263 -> 279,406 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (244,894 -> 245,164 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/costs
+    - `-Take the rates from your contract`
+    - `-Enter the per-million-token rates from your contract. Claude Code doesn’t fetch them from the Claude Console, so update the setting when the contract changes.`
+    - `+Write the setting`
+    - `+Enter the terms from your contract in one or both of these fields. The modelPricing entry has an example.`
+    - `+overrides : each model’s per-million-token rates`
+    - `+multiplier : below 1 for a flat discount or above 1 for a markup. A markup requires Claude Code v2.1.271 or later.`
+- **Anthropic / Claude / Claude Code skills** — changed (445,656 -> 446,002 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/skills
+    - `-MCP servers can provide skills . Using them requires Claude Code v2.1.331 or later. Claude reads a skill’s supporting files from the server as MCP resources . For prompts and rules, see Approvals for`
+    - `+MCP servers can provide skills . Using them requires Claude Code v2.1.331 or later. Skills from claude.ai connectors require v2.1.347 or later. Claude reads a skill’s supporting files from the server`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (264,640 -> 264,783 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+- **Anthropic / Claude / Claude Code settings** — changed (254,232 -> 254,375 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (383,305 -> 383,448 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (731,899 -> 739,134 chars; last seen 2026-12-17) — https://code.claude.com/docs/en/mcp
+    - `+Keep MCP skills off when the Team and Enterprise default changes`
+    - `-With Skills over MCP, a server can provide skills alongside its tools. This works for claude.ai connectors , servers you add , and servers from plugins . To serve skills from a server you build, impl`
+    - `-MCP skills are in public beta and require Claude Code v2.1.331 or later. In the Desktop app, check the Code tab’s Claude Code version . See where they’re supported .`
+    - `+With Skills over MCP, a server can provide skills alongside its tools. This works for claude.ai connectors , servers you add , and servers from plugins . To serve skills from a server you build , imp`
+    - `+MCP skills require Claude Code v2.1.331 or later. Skills from claude.ai connectors require v2.1.347 or later. In the Desktop app, check the Code tab’s Claude Code version . See where MCP skills are s`
+    - `+On January 21, 2027, MCP skills turn on by default for Team and Enterprise plans. See who the change affects and how to keep MCP skills off .`
+- **Anthropic / Claude / Prompting best practices (Claude platform docs)** — changed (5,238 -> 5,260 chars; last seen 2026-12-17) — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+    - `-Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) User profiles Claude Platform OAuth Linked billing Sign users in with Claude`
+    - `+Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (24,876 -> 24,745 chars; last seen 2026-12-17) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+Article Dec 17, 2026`
+    - `+How to evaluate new models: four best practices from six teams`
+    - `+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.`
+    - `+Article Dec 17, 2026`
+    - `+The path to an AI-native SDLC: where and how to start`
+    - `+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.`
+- **OpenAI / Codex / Codex best practices** — changed (27,278 -> 27,316 chars; last seen 2026-12-17) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / Codex prompting** — changed (33,427 -> 33,465 chars; last seen 2026-12-17) — https://learn.chatgpt.com/docs/prompting
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / Codex: build skills** — changed (23,397 -> 23,435 chars; last seen 2026-12-17) — https://learn.chatgpt.com/docs/build-skills
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / Codex app-server** — changed (133,193 -> 133,231 chars; last seen 2026-12-17) — https://learn.chatgpt.com/docs/app-server
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (40,074 -> 40,112 chars; last seen 2026-12-17) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (20,041 -> 20,079 chars; last seen 2026-12-17) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (51,751 -> 51,789 chars; last seen 2026-12-17) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (20,477 -> 20,515 chars; last seen 2026-12-17) — https://developers.openai.com/blog
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,400 -> 203,543 chars; last seen 2026-12-17) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,555 chars; last seen 2026-12-17) — https://github.com/firecrawl/firecrawl
+    - `-Issues 192 ( 192 )`
+    - `-Pull requests 807 ( 807 )`
+    - `+Issues 194 ( 194 )`
+    - `+Pull requests 826 ( 826 )`
+    - `-Fork 11.6k ( 11.6k )`
+    - `-Star 221k ( 221k ) You must be signed in to star a repository`
+- **Web scraping and search for agents / Exa docs** — changed (362,846 -> 363,124 chars; last seen 2026-12-17) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (87,308 -> 91,263 chars; last seen 2026-12-17) — https://docs.tavily.com/
+    - `-tavily_client = TavilyClient(api_key= "tvly-YOUR_API_KEY" )`
+    - `+tavily_client = TavilyClient( api_key = "tvly-YOUR_API_KEY" )`
+    - `-print(response)`
+    - `+print (response)`
+    - `-const { tavily } = require( "@tavily/core" );`
+    - `-const tvly = tavily({ apiKey: "tvly-YOUR_API_KEY" });`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-17) — https://github.com/unclecode/crawl4ai
+    - `-Issues 69 ( 69 )`
+    - `-Pull requests 356 ( 356 )`
+    - `+Issues 70 ( 70 )`
+    - `+Pull requests 344 ( 344 )`
+    - `-422 watching`
+    - `+423 watching`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,443 -> 4,443 chars; last seen 2026-12-17) — https://github.com/Wan-Video
+    - `-20.1k`
+    - `-2.8k`
+    - `+20.2k`
+    - `+2.9k`
+    - `-457`
+    - `+458`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (30,856 -> 30,894 chars; last seen 2026-12-17) — https://platform.openai.com/docs/guides/video-generation
+    - `+Outcomes`
+    - `+Daybreak Red Team Quickstart`
