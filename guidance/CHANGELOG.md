@@ -6309,3 +6309,92 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+120 watching`
     - `-119 watching`
     - `+120 watching`
+
+## 2026-12-22
+
+- **Anthropic / Claude / Claude Code best practices** — changed (279,010 -> 279,010 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code costs and context** — changed (245,089 -> 245,089 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code skills** — changed (446,028 -> 446,028 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (264,201 -> 264,888 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/commands
+    - `+/big-bets [area or idea] Start a cloud session to find the work that could make or save you the most money . Rolling out gradually, so check whether your / menu lists it. Requires Claude Code v2.1.35`
+    - `-/desktop Continue the current session in the Claude Code Desktop app. Requires a Claude subscription. See the /desktop requirements for supported platforms and their minimum versions. Alias: /app`
+    - `+/desktop Continue the current session in the Claude Code Desktop app. See the /desktop requirements for supported platforms, sign-ins, and their minimum versions. Alias: /app`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code settings** — changed (255,525 -> 255,606 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/settings
+    - `-Your organization’s allow rules still apply alongside yours. That’s expected: Claude Code merges permissions.allow across scopes, unless your organization sets allowManagedPermissionRulesOnly .`
+    - `+Your organization’s allow rules still apply alongside yours. That’s expected: Claude Code merges permissions.allow across scopes. If your organization sets allowManagedPermissionRulesOnly , the key l`
+    - `-Shared project settings ( .claude/settings.json ): read in a session with one repository outside a project’s threads, because the file is part of the clone and the session starts inside it. Commit a `
+    - `+Shared project settings ( .claude/settings.json ): read if the session started with one repository and none was added since. Commit a setting there to apply it in those sessions. Some sessions, such `
+    - `-/config : in your browser at claude.ai/code, opens Settings > Code instead of changing a value. To change a setting for a cloud session, set an environment variable on the environment. In a session w`
+    - `+/config : in your browser at claude.ai/code, opens Settings > Code . To change a setting for a cloud session, set an environment variable on the environment. In a session that reads your repository’s`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (389,160 -> 389,160 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code MCP** — changed (735,484 -> 736,532 chars; last seen 2026-12-21) — https://code.claude.com/docs/en/mcp
+    - `+If a tool is set to ask , a cloud scheduled task can run without that tool instead of waiting for approval.`
+    - `-Setting CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS keeps tool search off. You can’t override it by setting ENABLE_TOOL_SEARCH yourself. On Claude Code v2.1.227 or later, your organization can keep tool s`
+    - `+Outside the desktop app ’s Code tab, setting CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS keeps tool search off. You can’t override it by setting ENABLE_TOOL_SEARCH yourself. On Claude Code v2.1.227 or lat`
+    - `+The CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS variable has an exception in the desktop app ’s Code tab. If you set it yourself and sign in to the app with a Claude account, tool search can stay on. To t`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/mcp","slug":"/en/mcp","pageMetadata":{"sidebarTitle":"Reference","title":"Connect Claude Code to tools via MCP","description":"Learn how to connect Claude Code to your tools w`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (23,961 -> 23,975 chars; last seen 2026-12-21) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `+More for enterprises`
+    - `+Claude Partner Network`
+    - `+Startup program`
+    - `+Article Dec 21, 2026`
+    - `+Getting the most out of Opus 5.6`
+    - `+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.`
+- **Anthropic / Claude / Anthropic engineering blog index** — changed (4,467 -> 4,467 chars; last seen 2026-12-21) — https://www.anthropic.com/engineering
+    - `-23 posts`
+    - `+24 posts`
+    - `-23 posts`
+    - `+24 posts`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,543 -> 203,512 chars; last seen 2026-12-21) — https://docs.firecrawl.dev/
+    - `+Edit your Alexandria listing`
+    - `-Agent`
+    - `-Agent`
+    - `-Autonomous web data gathering powered by AI`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `-{"page":{"pagePath":"introduction","slug":"/introduction","pageMetadata":{"title":"Introduction","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,555 -> 20,598 chars; last seen 2026-12-21) — https://github.com/firecrawl/firecrawl
+    - `-Issues 195 ( 195 )`
+    - `-Pull requests 854 ( 854 )`
+    - `+Issues 198 ( 198 )`
+    - `+Pull requests 847 ( 847 )`
+    - `-222.7k stars`
+    - `+223.0k stars`
+- **Web scraping and search for agents / Exa docs** — changed (363,315 -> 363,625 chars; last seen 2026-12-21) — https://docs.exa.ai/
+    - `+Request Options & Betas`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (91,263 -> 91,233 chars; last seen 2026-12-21) — https://docs.tavily.com/
+    - `-Snapshot (Private Beta)`
+    - `+Snapshot`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-21) — https://github.com/unclecode/crawl4ai
+    - `-Issues 74 ( 74 )`
+    - `-Pull requests 355 ( 355 )`
+    - `+Issues 75 ( 75 )`
+    - `+Pull requests 360 ( 360 )`
+    - `-421 watching`
+    - `+422 watching`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,845 -> 4,443 chars; last seen 2026-12-21) — https://github.com/Wan-Video
+    - `-408`
+    - `+410`
+    - `-Uh oh!`
+    - `-There was an error while loading. Please reload this page .`
+    - `-20,462`
+    - `-Apache-2.0`
