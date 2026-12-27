@@ -6807,3 +6807,50 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+4.4k`
     - `-414`
     - `+416`
+
+## 2026-12-27
+
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,598 -> 20,598 chars; last seen 2026-12-26) — https://github.com/firecrawl/firecrawl
+    - `-Issues 232 ( 232 )`
+    - `-Pull requests 916 ( 916 )`
+    - `+Issues 238 ( 238 )`
+    - `+Pull requests 947 ( 947 )`
+    - `-Star 224k ( 224k ) You must be signed in to star a repository`
+    - `+Star 225k ( 225k ) You must be signed in to star a repository`
+- **Web scraping and search for agents / Exa docs** — changed (363,738 -> 363,738 chars; last seen 2026-12-26) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+- **Web scraping and search for agents / Tavily docs** — changed (91,247 -> 91,304 chars; last seen 2026-12-26) — https://docs.tavily.com/
+    - `+Status`
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-26) — https://github.com/unclecode/crawl4ai
+    - `-Issues 61 ( 61 )`
+    - `-Pull requests 392 ( 392 )`
+    - `+Issues 64 ( 64 )`
+    - `+Pull requests 404 ( 404 )`
+    - `-423 watching`
+    - `+422 watching`
+- **Web scraping and search for agents / Jina Reader** — changed (32,647 -> 31,086 chars; last seen 2026-12-26) — https://jina.ai/reader/
+    - `+What is Reader?`
+    - `+A proxy that accesses any URL and transforms the main content into plain text optimized for LLMs.`
+    - `+https://r.jina.ai/`
+    - `+Put r.jina.ai before any address`
+    - `+Read`
+    - `+The page comes back as Markdown. No key, no account, nothing to install. It has worked this way since April 2024.`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,441 -> 4,439 chars; last seen 2026-12-26) — https://github.com/Wan-Video
+    - `-20.9k`
+    - `+21k`
+    - `-461`
+    - `+462`
+    - `-20,888`
+    - `-Apache-2.0`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-26) — https://github.com/Lightricks/LTX-Video
+    - `-Star 11.8k ( 11.8k ) You must be signed in to star a repository`
+    - `+Star 11.9k ( 11.9k ) You must be signed in to star a repository`
+    - `-11.8k stars`
+    - `+11.9k stars`
+    - `-11.8k stars`
+    - `+11.9k stars`
