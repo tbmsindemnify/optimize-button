@@ -6854,3 +6854,102 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+11.9k stars`
     - `-11.8k stars`
     - `+11.9k stars`
+
+## 2026-12-28
+
+- **Anthropic / Claude / Claude Code best practices** — changed (279,010 -> 279,033 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/best-practices","slug":"/en/best-practices","pageMetadata":{"title":"Best practices for Claude Code","sidebarTitle":"Best practices","description":"Get more out of Claude Code`
+- **Anthropic / Claude / Claude Code costs and context** — changed (245,089 -> 245,089 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/costs","slug":"/en/costs","pageMetadata":{"sidebarTitle":"Costs","title":"Manage costs effectively","description":"Track token usage, set team spend limits, and reduce Claude `
+- **Anthropic / Claude / Claude Code skills** — changed (446,028 -> 446,028 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/skills","slug":"/en/skills","pageMetadata":{"title":"Extend Claude with skills","description":"Create, manage, and share skills to extend Claude's capabilities in Claude Code.`
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (264,888 -> 264,189 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/commands
+    - `-/fast [on|off] Toggle fast mode on or off. Run it while Claude is responding and Claude Code toggles fast mode without waiting for the turn to end, though the running turn finishes at its original sp`
+    - `+/fast [on|off] Toggle fast mode on or off, including while Claude is working . Availability in non-interactive mode with -p is limited; see Toggle fast mode`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/commands","slug":"/en/commands","pageMetadata":{"title":"Commands","description":"Reference for commands available in Claude Code, including built-in commands and bundled skil`
+- **Anthropic / Claude / Claude Code settings** — changed (255,666 -> 255,666 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/settings","slug":"/en/settings","pageMetadata":{"title":"Settings files and precedence","description":"Change Claude Code settings, pick the scope a key belongs in, verify the`
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (388,620 -> 389,081 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-When Claude Code deletes the options and secrets, it also deletes the files that v2.1.326 or later extracted into ~/.claude/plugins/mcpb/ from the plugin’s MCP bundles . It keeps them while another p`
+    - `+When Claude Code deletes the options and secrets, it also deletes the files that v2.1.326 or later extracted into ~/.claude/plugins/mcpb/ from the plugin’s MCP bundles . It keeps them while another p`
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `-{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"page":{"pagePath":"en/plugins/cli-reference","slug":"/en/plugins/cli-reference","pageMetadata":{"title":"Plugin commands reference","sidebarTitle":"Plugin commands","description":"Reference for the`
+- **Anthropic / Claude / Claude Code MCP** — changed (736,510 -> 736,673 chars; last seen 2026-12-27) — https://code.claude.com/docs/en/mcp
+    - `-Authenticate with remote MCP servers Authenticate from the command line`
+    - `+Authenticate with remote MCP servers Sign in to an MCP server from a session`
+    - `+Authenticate from the command line`
+    - `+Sign in again after a server rejects your token`
+    - `+Sign out of an MCP server`
+    - `-Many cloud-based MCP servers require authentication. Claude Code supports OAuth 2.0 for secure connections.`
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (24,671 -> 23,975 chars; last seen 2026-12-27) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `-More from Claude`
+    - `-Capabilities`
+    - `-Extensions`
+    - `-Models`
+    - `-Product announcement`
+    - `-Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **Web scraping and search for agents / Firecrawl docs** — changed (184,707 -> 203,550 chars; last seen 2026-12-27) — https://docs.firecrawl.dev/
+    - `-query= "firecrawl" ,`
+    - `-limit=3,`
+    - `-print(results)`
+    - `+query = "firecrawl" ,`
+    - `+limit = 3 ,`
+    - `+print (results)`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,598 -> 20,598 chars; last seen 2026-12-27) — https://github.com/firecrawl/firecrawl
+    - `-Issues 238 ( 238 )`
+    - `-Pull requests 947 ( 947 )`
+    - `+Issues 252 ( 252 )`
+    - `+Pull requests 963 ( 963 )`
+    - `-224.5k stars`
+    - `+225.0k stars`
+- **Web scraping and search for agents / Exa docs** — changed (363,738 -> 363,738 chars; last seen 2026-12-27) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Start building with Exa","sidebarTitle":"Overview","description":"A powerful web search tool designed for agents. Everything optimized `
+- **Web scraping and search for agents / Tavily docs** — changed (91,304 -> 91,304 chars; last seen 2026-12-27) — https://docs.tavily.com/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `-{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Tavily Docs","colors":{"primary":"#80AF9B","light":"#80AF9B","dark":"#817FFF"},"logo":{"light":"https://mintcdn.com/t`
+    - `+{"page":{"pagePath":"index","slug":"/","pageMetadata":{"title":"Connect your AI agent to the web","sidebarTitle":"Quickstart","description":"Add Tavily's web search, extraction, crawling, and researc`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-27) — https://github.com/unclecode/crawl4ai
+    - `-Issues 64 ( 64 )`
+    - `-Pull requests 404 ( 404 )`
+    - `+Issues 66 ( 66 )`
+    - `+Pull requests 417 ( 417 )`
+    - `-422 watching`
+    - `+423 watching`
+- **Web scraping and search for agents / Jina Reader** — changed (31,086 -> 31,891 chars; last seen 2026-12-27) — https://jina.ai/reader/
+    - `-Use it without an API key, or add one for a higher rate limit. Every new API key comes with 10M free tokens.`
+    - `+Use it without an API key, or add one for a higher rate limit. A free API key comes with 10M tokens.`
+    - `-Yes, you can either use the native PDF support from the Reader (https://r.jina.ai/https://arxiv.org/pdf/2310.19923v4) or use the HTML version from the arXiv (https://r.jina.ai/https://arxiv.org/html/`
+    - `+Yes, you can either use the native PDF support from the Reader (https://r.jina.ai/ https://arxiv.org/ pdf/ 2310.19923v4) or use the HTML version from the arXiv (https://r.jina.ai/ https://arxiv.org/ `
+    - `-Yes. New users get an auto-generated API key with free tokens usable across any of our models. Once the free tokens are consumed, you can purchase additional tokens for the key in the 'Buy tokens' ta`
+    - `+Yes. Create a key at jina.ai/api-key: it comes with 10M free tokens for all our models. Once they are used up, you can buy more tokens for the key in the 'Buy tokens' tab.`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,439 -> 4,443 chars; last seen 2026-12-27) — https://github.com/Wan-Video
+    - `-21k`
+    - `+21.3k`
+    - `+3.1k`
+    - `-416`
+    - `+417`
+    - `-21,016`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-27) — https://github.com/Lightricks/LTX-Video
+    - `-Pull requests 16 ( 16 )`
+    - `+Pull requests 17 ( 17 )`
