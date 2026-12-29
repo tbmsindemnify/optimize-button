@@ -6953,3 +6953,90 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
 - **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-27) — https://github.com/Lightricks/LTX-Video
     - `-Pull requests 16 ( 16 )`
     - `+Pull requests 17 ( 17 )`
+
+## 2026-12-29
+
+- **Anthropic / Claude / Claude Code best practices** — changed (279,033 -> 279,127 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/best-practices
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code costs and context** — changed (245,089 -> 245,183 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/costs
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code skills** — changed (446,028 -> 446,122 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/skills
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code commands (incl. /compact)** — changed (264,189 -> 264,283 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/commands
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code settings** — changed (255,666 -> 255,760 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/settings
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code plugins CLI** — changed (389,081 -> 389,175 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/plugins/cli-reference
+    - `-{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+    - `+{"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Claude Code Docs","description":"Official documentation for Claude Code, Anthropic's agentic coding tool available in `
+- **Anthropic / Claude / Claude Code MCP** — changed (736,673 -> 735,642 chars; last seen 2026-12-28) — https://code.claude.com/docs/en/mcp
+    - `-In the VS Code extension or the desktop app, follow Install a plugin instead of this step. In a terminal, start Claude Code by running claude , then enter this at its prompt:`
+    - `+To install in the VS Code extension or desktop app, follow Install a plugin . In a terminal, run claude , then paste this command at the Claude Code prompt:`
+    - `-If the install fails, match the message Claude Code reports:`
+    - `-Marketplace "claude-plugins-official" not found : add the marketplace with /plugin marketplace add anthropics/claude-plugins-official , then retry the install.`
+    - `-Plugin "<name>" not found in marketplace "claude-plugins-official" : your local copy of the marketplace catalog may be out of date. Refresh it with /plugin marketplace update claude-plugins-official `
+    - `-If the install summary reports Run /reload-plugins to apply. , Claude Code then runs that reload for you. If the reload warns that your next message would re-read the conversation, run /reload-plugin`
+- **OpenAI / Codex / Codex best practices** — changed (27,484 -> 27,459 chars; last seen 2026-12-28) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `-Reasoning best practices`
+- **OpenAI / Codex / Codex prompting** — changed (33,633 -> 33,608 chars; last seen 2026-12-28) — https://learn.chatgpt.com/docs/prompting
+    - `-Reasoning best practices`
+- **OpenAI / Codex / Codex: build skills** — changed (23,603 -> 23,578 chars; last seen 2026-12-28) — https://learn.chatgpt.com/docs/build-skills
+    - `-Reasoning best practices`
+- **OpenAI / Codex / Codex app-server** — changed (133,422 -> 133,397 chars; last seen 2026-12-28) — https://learn.chatgpt.com/docs/app-server
+    - `-Reasoning best practices`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (40,578 -> 40,553 chars; last seen 2026-12-28) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `-Reasoning best practices`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (20,249 -> 20,224 chars; last seen 2026-12-28) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `-Reasoning best practices`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (52,206 -> 51,004 chars; last seen 2026-12-28) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `-Reasoning best practices`
+    - `-Reasoning best practices`
+    - `-A key choice to make when generating content through the API is which model you want to use - the model parameter of the code samples above. You can find a full listing of available models here . Her`
+    - `-Reasoning models generate an internal chain of thought to analyze the input prompt, and excel at understanding complex tasks and multi-step planning. They are also generally slower and more expensive`
+    - `-GPT models are fast, cost-efficient, and highly intelligent, but benefit from more explicit instructions around how to accomplish tasks.`
+    - `-Large and small (mini or nano) models offer trade-offs for speed, cost, and intelligence. Large models are more effective at understanding prompts and solving problems across domains, while small mod`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (20,857 -> 20,832 chars; last seen 2026-12-28) — https://developers.openai.com/blog
+    - `-Reasoning best practices`
+- **Web scraping and search for agents / Firecrawl docs** — changed (203,550 -> 203,550 chars; last seen 2026-12-28) — https://docs.firecrawl.dev/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Firecrawl Docs","description":"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects you`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,598 -> 20,598 chars; last seen 2026-12-28) — https://github.com/firecrawl/firecrawl
+    - `-Issues 252 ( 252 )`
+    - `-Pull requests 963 ( 963 )`
+    - `+Issues 264 ( 264 )`
+    - `+Pull requests 987 ( 987 )`
+    - `-Fork 11.7k ( 11.7k )`
+    - `+Fork 11.8k ( 11.8k )`
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-28) — https://github.com/unclecode/crawl4ai
+    - `-Pull requests 417 ( 417 )`
+    - `+Pull requests 428 ( 428 )`
+    - `-Star 89.5k ( 89.5k ) You must be signed in to star a repository`
+    - `+Star 89.6k ( 89.6k ) You must be signed in to star a repository`
+    - `-89.5k stars`
+    - `+89.6k stars`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,443 -> 4,443 chars; last seen 2026-12-28) — https://github.com/Wan-Video
+    - `-21.3k`
+    - `+21.4k`
+    - `-17.8k`
+    - `+17.9k`
+    - `-21,263`
+    - `-Apache-2.0`
+- **Video generation / Seedance (ByteDance Seed)** — changed (4,533 -> 4,526 chars; last seen 2026-12-28) — https://seed.bytedance.com/
+    - `-Seed Audio 1.5`
+    - `-Audio creation for professional production.`
+    - `+SeedWorld 1.0 Preview`
+    - `+State-of-the-art world simulation with precise control over space, motion, and events.`
+    - `+World Model SeedWorld Launch`
+    - `+Dec 29, 2026 Visual Learn more`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (31,062 -> 31,037 chars; last seen 2026-12-28) — https://platform.openai.com/docs/guides/video-generation
+    - `-Reasoning best practices`
+- **Video generation / LTX-Video GitHub (open weights)** — changed (20,433 -> 20,433 chars; last seen 2026-12-28) — https://github.com/Lightricks/LTX-Video
+    - `-120 watching`
+    - `+119 watching`
+    - `-120 watching`
+    - `+119 watching`
