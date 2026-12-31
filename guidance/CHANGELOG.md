@@ -7171,3 +7171,98 @@ What changed on the labs' own pages and the tool catalogs, by day. Snapshots liv
     - `+120 watching`
     - `-119 watching`
     - `+120 watching`
+
+## 2026-12-31
+
+- **Anthropic / Claude / Building agents: when to fold subagents into the main loop** — changed (24,671 -> 23,975 chars; last seen 2026-12-30) — https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+    - `-More from Claude`
+    - `-Capabilities`
+    - `-Extensions`
+    - `-Models`
+    - `-Product announcement`
+    - `-Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.`
+- **OpenAI / Codex / Codex best practices** — changed (27,452 -> 27,452 chars; last seen 2026-12-30) — https://learn.chatgpt.com/docs/learn/best-practices
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / Codex prompting** — changed (33,601 -> 33,601 chars; last seen 2026-12-30) — https://learn.chatgpt.com/docs/prompting
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / Codex: build skills** — changed (23,571 -> 23,571 chars; last seen 2026-12-30) — https://learn.chatgpt.com/docs/build-skills
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / Codex app-server** — changed (133,390 -> 133,390 chars; last seen 2026-12-30) — https://learn.chatgpt.com/docs/app-server
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / Codex MCP (CLI)** — changed (40,546 -> 40,546 chars; last seen 2026-12-30) — https://learn.chatgpt.com/docs/extend/mcp?surface=cli
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / Rethinking skills and prompts for GPT-6 Astra** — changed (20,210 -> 20,210 chars; last seen 2026-12-30) — https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / OpenAI prompt engineering guide** — changed (51,109 -> 51,109 chars; last seen 2026-12-30) — https://platform.openai.com/docs/guides/prompt-engineering
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **OpenAI / Codex / OpenAI developers blog index** — changed (20,931 -> 20,931 chars; last seen 2026-12-30) — https://developers.openai.com/blog
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
+- **Web scraping and search for agents / Firecrawl GitHub** — changed (20,598 -> 20,073 chars; last seen 2026-12-30) — https://github.com/firecrawl/firecrawl
+    - `-Issues 265 ( 265 )`
+    - `-Pull requests 995 ( 995 )`
+    - `+Issues 273 ( 273 )`
+    - `+Pull requests 1k ( 1k )`
+    - `-Star 226k ( 226k ) You must be signed in to star a repository`
+    - `+Star 227k ( 227k ) You must be signed in to star a repository`
+- **Web scraping and search for agents / Exa docs** — changed (363,818 -> 363,820 chars; last seen 2026-12-30) — https://docs.exa.ai/
+    - `-{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+    - `+{"docsConfig":{"theme":"aspen","$schema":"https://mintlify.com/docs.json","name":"Exa","description":"A powerful web search tool designed for agents. Everything optimized to get you token-efficient, `
+- **Web scraping and search for agents / Crawl4AI GitHub** — changed (23,520 -> 23,520 chars; last seen 2026-12-30) — https://github.com/unclecode/crawl4ai
+    - `-Pull requests 450 ( 450 )`
+    - `+Pull requests 453 ( 453 )`
+- **Web scraping and search for agents / Jina Reader** — changed (31,891 -> 31,899 chars; last seen 2026-12-30) — https://jina.ai/reader/
+    - `+Pricing`
+- **Video generation / Wan (Alibaba) GitHub** — changed (4,845 -> 4,845 chars; last seen 2026-12-30) — https://github.com/Wan-Video
+    - `-21.6k`
+    - `+21.7k`
+    - `-462`
+    - `+461`
+    - `-418`
+    - `+419`
+- **Video generation / OpenAI video guide (Sora shutdown notice)** — changed (31,030 -> 31,030 chars; last seen 2026-12-30) — https://platform.openai.com/docs/guides/video-generation
+    - `-For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending`
+    - `-.md to the page URL.`
+    - `+For the complete documentation index, see`
+    - `+llms.txt . Markdown versions of`
+    - `+documentation pages are available by appending .md to the page`
+    - `+URL.`
