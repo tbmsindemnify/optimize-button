@@ -1,200 +1,200 @@
 {
   "https://ai.google.dev/gemini-api/docs/video": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "sha256": "dc0cb25c4b4ed1d6fdc8d27da5c16693ec8d1490adc52a18f701d99955d0be7b",
     "snapshot": "guidance/snapshots/2026-11-02/ai-google-dev-gemini-api-docs-video.txt",
     "title": "Google Veo (Gemini API video docs)"
   },
   "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "sha256": "ca318261b944c4da23fcd5e889a1d081c68fdf936bba0d7be80ebc5a7e7e9695",
     "snapshot": "guidance/snapshots/2026-12-31/claude-com-resources-articles-building-agents-when-to-fold-subagents-into-your-main-agent-loop.txt",
     "title": "Building agents: when to fold subagents into the main loop"
   },
   "https://code.claude.com/docs/en/best-practices": {
-    "checked": "2026-12-31",
-    "sha256": "e8cb51c8ffb64443a5fb63ac4b6354765511c6f64d65ee2d1bf4bcff96222d58",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-best-practices.txt",
+    "checked": "2027-01-01",
+    "sha256": "83eacff3880276cea27dc1b3e5df337e90fcce9c29ac72a84751c7e814ffe164",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-best-practices.txt",
     "title": "Claude Code best practices"
   },
   "https://code.claude.com/docs/en/commands": {
-    "checked": "2026-12-31",
-    "sha256": "5f464f2a900b98a945220c9dc010c31df9878a5b88098aebfd341afeb228d754",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-commands.txt",
+    "checked": "2027-01-01",
+    "sha256": "50a448eaeaa6975d9dbc58e1cd3272e6030133115425b14f56908a2d1e06893f",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-commands.txt",
     "title": "Claude Code commands (incl. /compact)"
   },
   "https://code.claude.com/docs/en/costs": {
-    "checked": "2026-12-31",
-    "sha256": "a51caac4866858a00974a1d26c92a53ce506a0a08e2575404b9fb9cf5bbd7e7a",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-costs.txt",
+    "checked": "2027-01-01",
+    "sha256": "72301b4b418bede9aa3f7661acdf2bd20e8f0ca58ed12f99afa0105498805c36",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-costs.txt",
     "title": "Claude Code costs and context"
   },
   "https://code.claude.com/docs/en/mcp": {
-    "checked": "2026-12-31",
-    "sha256": "75c61b1c7e6e79f57e83cc87f8cbc558dcb85054a1323da23fa07e397752dbe5",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-mcp.txt",
+    "checked": "2027-01-01",
+    "sha256": "f8c64d032a0bd9682000447961d8e4bc3a72363f73b368dd08e379c8ebbb594e",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-mcp.txt",
     "title": "Claude Code MCP"
   },
   "https://code.claude.com/docs/en/plugins/cli-reference": {
-    "checked": "2026-12-31",
-    "sha256": "6af5d81404adcab42dc4d3205ad12d1ab952fca847ff53a4ae2a9635f027d2cf",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-plugins-cli-reference.txt",
+    "checked": "2027-01-01",
+    "sha256": "ec4517d61afe7a8ddd055173866c670ef452e2231d0e0db52f1f1c5b0aab7aa9",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-plugins-cli-reference.txt",
     "title": "Claude Code plugins CLI"
   },
   "https://code.claude.com/docs/en/settings": {
-    "checked": "2026-12-31",
-    "sha256": "3acda9ccedd3db21493b61ac987d7340165a287fb9b28e1424ce2bad70fc9dbb",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-settings.txt",
+    "checked": "2027-01-01",
+    "sha256": "8af073d0529b4117d8053fd8a44022f29ea1e4b4a12bff579bf1ffb5bc1d8ba2",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-settings.txt",
     "title": "Claude Code settings"
   },
   "https://code.claude.com/docs/en/skills": {
-    "checked": "2026-12-31",
-    "sha256": "04b257b4bbb95f131ea69d6a50a1804f38c5fcdf8a07ce2573793358b81710f1",
-    "snapshot": "guidance/snapshots/2026-12-30/code-claude-com-docs-en-skills.txt",
+    "checked": "2027-01-01",
+    "sha256": "8a430f01050c24c99097d719b5509cae157de1785dd9407fcdd9d81e66ae24cf",
+    "snapshot": "guidance/snapshots/2027-01-01/code-claude-com-docs-en-skills.txt",
     "title": "Claude Code skills"
   },
   "https://developers.openai.com/blog": {
-    "checked": "2026-12-31",
-    "sha256": "0754a419a4e8ee85399abf258f52e573e87f27d0a23da105d6047948fe5cf4d9",
-    "snapshot": "guidance/snapshots/2026-12-31/developers-openai-com-blog.txt",
+    "checked": "2027-01-01",
+    "sha256": "13753c66d7d6f25a4de1859d2009724b4b25eb86af30f9cf59f53a59d7a397d2",
+    "snapshot": "guidance/snapshots/2027-01-01/developers-openai-com-blog.txt",
     "title": "OpenAI developers blog index"
   },
   "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra": {
-    "checked": "2026-12-31",
-    "sha256": "0cc4a955ba20596c9e7a06d89a74e9250b2fb2f5659ab1b213e33c7d79ee3b2d",
-    "snapshot": "guidance/snapshots/2026-12-31/developers-openai-com-blog-rethinking-skills-and-prompts-for-gpt-6-astra.txt",
+    "checked": "2027-01-01",
+    "sha256": "ecef08b22bece292b1910bf20c298a792f4c42207eb31b388799cbbd5d471fb7",
+    "snapshot": "guidance/snapshots/2027-01-01/developers-openai-com-blog-rethinking-skills-and-prompts-for-gpt-6-astra.txt",
     "title": "Rethinking skills and prompts for GPT-6 Astra"
   },
   "https://docs.exa.ai/": {
-    "checked": "2026-12-31",
-    "sha256": "e5f8196e983f891cc8fab0e5ec74f2f826856559b2a86c8d3a3b8d0e31b22416",
-    "snapshot": "guidance/snapshots/2026-12-31/docs-exa-ai.txt",
+    "checked": "2027-01-01",
+    "sha256": "5565c0b6a7f3ca328cde3e684532777387d71773aba78e4c4842749a05a58516",
+    "snapshot": "guidance/snapshots/2027-01-01/docs-exa-ai.txt",
     "title": "Exa docs"
   },
   "https://docs.firecrawl.dev/": {
-    "checked": "2026-12-31",
-    "sha256": "e4ce767934571e1c053c8ed2b1f53705fae478e4b026d378045184f7e31e9b99",
-    "snapshot": "guidance/snapshots/2026-12-30/docs-firecrawl-dev.txt",
+    "checked": "2027-01-01",
+    "sha256": "bc154fdcee7d5e40b66024a058c166f4328dfaa31b801495c9b094222f3b7f64",
+    "snapshot": "guidance/snapshots/2027-01-01/docs-firecrawl-dev.txt",
     "title": "Firecrawl docs"
   },
   "https://docs.tavily.com/": {
-    "checked": "2026-12-31",
-    "sha256": "d0159876d97dd3382fc2a241752669590a9eda7715cf599ab8f62fdb261af964",
-    "snapshot": "guidance/snapshots/2026-12-30/docs-tavily-com.txt",
+    "checked": "2027-01-01",
+    "sha256": "f26e8ca11bf1f72be0b472eb95c75a62024120682acefdbc11fb3abc25a94f05",
+    "snapshot": "guidance/snapshots/2027-01-01/docs-tavily-com.txt",
     "title": "Tavily docs"
   },
   "https://exa.ai/privacy": {
-    "checked": "2026-12-31",
-    "sha256": "e554250a75d636774bbc787a939436444b07b660a16d25d1b0ae05ec87de13b5",
-    "snapshot": "guidance/snapshots/2026-12-23/exa-ai-privacy.txt",
+    "checked": "2027-01-01",
+    "sha256": "a616edb29e9a94130b7aa3a48e53b21313caddd1454095066866aad22b4efefc",
+    "snapshot": "guidance/snapshots/2027-01-01/exa-ai-privacy.txt",
     "title": "Exa privacy policy (query use)"
   },
   "https://github.com/Lightricks/LTX-Video": {
-    "checked": "2026-12-31",
-    "sha256": "c45df24dc7566fb2377391b87fa49d7e93da8387a7423410fff9d49470f17da4",
-    "snapshot": "guidance/snapshots/2026-12-30/github-com-Lightricks-LTX-Video.txt",
+    "checked": "2027-01-01",
+    "sha256": "367363d7d6cec8e98d98d39076fc7cbde996964ae282b5380835a60c2bec620c",
+    "snapshot": "guidance/snapshots/2027-01-01/github-com-Lightricks-LTX-Video.txt",
     "title": "LTX-Video GitHub (open weights)"
   },
   "https://github.com/Wan-Video": {
-    "checked": "2026-12-31",
-    "sha256": "726e34572fdeb9b66b7d6f8b94fcfd609f05cc6024daff38fc994d85c779761b",
-    "snapshot": "guidance/snapshots/2026-12-31/github-com-Wan-Video.txt",
+    "checked": "2027-01-01",
+    "sha256": "243d5ae0e0f185bb2701f0e1f114cef1d2c74a8e9001ddb3f58551efb0ba1fae",
+    "snapshot": "guidance/snapshots/2027-01-01/github-com-Wan-Video.txt",
     "title": "Wan (Alibaba) GitHub"
   },
   "https://github.com/firecrawl/firecrawl": {
-    "checked": "2026-12-31",
-    "sha256": "0ceb71a9fe66c42962485e04722bca518593aa26d97b85ce259da67c3b933c56",
-    "snapshot": "guidance/snapshots/2026-12-31/github-com-firecrawl-firecrawl.txt",
+    "checked": "2027-01-01",
+    "sha256": "032aae938504dc4c1b729c9dbec29e69e20fa923f50165b55e7878851dc95b66",
+    "snapshot": "guidance/snapshots/2027-01-01/github-com-firecrawl-firecrawl.txt",
     "title": "Firecrawl GitHub"
   },
   "https://github.com/unclecode/crawl4ai": {
-    "checked": "2026-12-31",
-    "sha256": "f6a0f5cfd3fc90ca0f5ad45a904ecb0f395f869fe25702827cfd125c572b7285",
-    "snapshot": "guidance/snapshots/2026-12-31/github-com-unclecode-crawl4ai.txt",
+    "checked": "2027-01-01",
+    "sha256": "b4a8ec3fc57a8ee0a97952123c007baa90fe6e6723dcd599b992510cb6e14240",
+    "snapshot": "guidance/snapshots/2027-01-01/github-com-unclecode-crawl4ai.txt",
     "title": "Crawl4AI GitHub"
   },
   "https://jina.ai/reader/": {
-    "checked": "2026-12-31",
-    "sha256": "6d7a6a941745891f037a70cfca8f2c2f782641674350a2cf727488708acbf009",
-    "snapshot": "guidance/snapshots/2026-12-31/jina-ai-reader.txt",
+    "checked": "2027-01-01",
+    "sha256": "308fcc32c6811fa9b5e6473d8a8866301a19e72144163822dbf2ce1ad4a52cfb",
+    "snapshot": "guidance/snapshots/2027-01-01/jina-ai-reader.txt",
     "title": "Jina Reader"
   },
   "https://klingai.com/": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "sha256": "e2cc9ff055b31e6f6afb34c28fb4d87476c95da41d1818ef4a881d7cab0b5cc0",
     "snapshot": "guidance/snapshots/2026-12-24/klingai-com.txt",
     "title": "Kling AI"
   },
   "https://learn.chatgpt.com/docs/app-server": {
-    "checked": "2026-12-31",
-    "sha256": "e2e8de67e68d8b390a733459317bb2ea91c0247ea2e29b0d9c849a23c02cdf73",
-    "snapshot": "guidance/snapshots/2026-12-31/learn-chatgpt-com-docs-app-server.txt",
+    "checked": "2027-01-01",
+    "sha256": "72961ac1e7a51f2bbc2e6d39bd0589d18fe209a0815bbffb750ccee9dc491021",
+    "snapshot": "guidance/snapshots/2027-01-01/learn-chatgpt-com-docs-app-server.txt",
     "title": "Codex app-server"
   },
   "https://learn.chatgpt.com/docs/build-skills": {
-    "checked": "2026-12-31",
-    "sha256": "76327380f549cdb26ea56907c78c551725a4476c1ee2f12084c34ff0c51072e2",
-    "snapshot": "guidance/snapshots/2026-12-31/learn-chatgpt-com-docs-build-skills.txt",
+    "checked": "2027-01-01",
+    "sha256": "f8e8867623937254180c8179db6a9ebffb6d7247edd7f86f76d35cd83cabcba7",
+    "snapshot": "guidance/snapshots/2027-01-01/learn-chatgpt-com-docs-build-skills.txt",
     "title": "Codex: build skills"
   },
   "https://learn.chatgpt.com/docs/extend/mcp?surface=cli": {
-    "checked": "2026-12-31",
-    "sha256": "404b875d0597f092eb5bf6620b402ea2ccc8bca0db90438f5fe8aad3e0012ea0",
-    "snapshot": "guidance/snapshots/2026-12-31/learn-chatgpt-com-docs-extend-mcp-surface-cli.txt",
+    "checked": "2027-01-01",
+    "sha256": "c778c420535e69cd4222d5586432ebc44bee385ee5877e1f74d5e5778786c191",
+    "snapshot": "guidance/snapshots/2027-01-01/learn-chatgpt-com-docs-extend-mcp-surface-cli.txt",
     "title": "Codex MCP (CLI)"
   },
   "https://learn.chatgpt.com/docs/learn/best-practices": {
-    "checked": "2026-12-31",
-    "sha256": "80506707cd681988d6914de2a11c510e1834ae1c70f96542624a990206057e37",
-    "snapshot": "guidance/snapshots/2026-12-31/learn-chatgpt-com-docs-learn-best-practices.txt",
+    "checked": "2027-01-01",
+    "sha256": "409524fad6f085b2ac13f0cbf2d7f9173d53980543f3d10fa05d0b600b636d02",
+    "snapshot": "guidance/snapshots/2027-01-01/learn-chatgpt-com-docs-learn-best-practices.txt",
     "title": "Codex best practices"
   },
   "https://learn.chatgpt.com/docs/prompting": {
-    "checked": "2026-12-31",
-    "sha256": "2a2d3e26696ffb0fdb6416075e807bc971fb3b2f61406395a00da4a168a05a21",
-    "snapshot": "guidance/snapshots/2026-12-31/learn-chatgpt-com-docs-prompting.txt",
+    "checked": "2027-01-01",
+    "sha256": "f1b35283595723e0b012fe54079ae046be68167e4bc4174d60747c3872228adb",
+    "snapshot": "guidance/snapshots/2027-01-01/learn-chatgpt-com-docs-prompting.txt",
     "title": "Codex prompting"
   },
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "sha256": "c77b923292eb307c5c6f0f897da72049deb34afbef6514f36eb8d459b802fba5",
     "snapshot": "guidance/snapshots/2026-12-21/platform-claude-com-docs-en-build-with-claude-prompt-engineering-overview.txt",
     "title": "Prompting best practices (Claude platform docs)"
   },
   "https://platform.openai.com/docs/guides/prompt-engineering": {
-    "checked": "2026-12-31",
-    "sha256": "2e23f85b0425d321073b2f9e71b320fb0883e2417a17a2e937c522cc7b421873",
-    "snapshot": "guidance/snapshots/2026-12-31/platform-openai-com-docs-guides-prompt-engineering.txt",
+    "checked": "2027-01-01",
+    "sha256": "65225fbeb1c313c59e4bb20de3176888384a339d9ab9754c737f69609279233a",
+    "snapshot": "guidance/snapshots/2027-01-01/platform-openai-com-docs-guides-prompt-engineering.txt",
     "title": "OpenAI prompt engineering guide"
   },
   "https://platform.openai.com/docs/guides/video-generation": {
-    "checked": "2026-12-31",
-    "sha256": "04deef29d0930a78e1445c24b6486ce67fcf41af330b8cc822ed0a4688e5d4cb",
-    "snapshot": "guidance/snapshots/2026-12-31/platform-openai-com-docs-guides-video-generation.txt",
+    "checked": "2027-01-01",
+    "sha256": "76f1ed7b53bcce14e900cdc23a93bb0bd89b4eec7467e3bc28160c18d662d16e",
+    "snapshot": "guidance/snapshots/2027-01-01/platform-openai-com-docs-guides-video-generation.txt",
     "title": "OpenAI video guide (Sora shutdown notice)"
   },
   "https://runwayml.com/": {
-    "checked": "2026-12-31",
-    "sha256": "8944ec0049183c1f53b51cc8c03776e9ff17ac3b3c57fe4a8f8faf9b7d60ea33",
-    "snapshot": "guidance/snapshots/2026-12-25/runwayml-com.txt",
+    "checked": "2027-01-01",
+    "sha256": "8640a5099177433821260bde671c31be36ac1bae66e1176f48bd0f1269e34966",
+    "snapshot": "guidance/snapshots/2027-01-01/runwayml-com.txt",
     "title": "Runway"
   },
   "https://seed.bytedance.com/": {
-    "checked": "2026-12-31",
-    "sha256": "92e54ca920d86bf82fe2aa74e9dd5bcfd8dba766de584831b55a20370b6122ee",
-    "snapshot": "guidance/snapshots/2026-12-29/seed-bytedance-com.txt",
+    "checked": "2027-01-01",
+    "sha256": "f24ff0e96889733e3321e0cbd563e49ea5168b660d0ce67ec3fb420c55d78976",
+    "snapshot": "guidance/snapshots/2027-01-01/seed-bytedance-com.txt",
     "title": "Seedance (ByteDance Seed)"
   },
   "https://www.anthropic.com/engineering": {
-    "checked": "2026-12-31",
-    "sha256": "37e187dfc848df8e2d07d14486bf797c19c78216f68846d08d559ced6a69e448",
-    "snapshot": "guidance/snapshots/2026-12-24/www-anthropic-com-engineering.txt",
+    "checked": "2027-01-01",
+    "sha256": "dca214fc486d80a75ca8a55c877c84d3697bad888ce10ea3944c375920de7881",
+    "snapshot": "guidance/snapshots/2027-01-01/www-anthropic-com-engineering.txt",
     "title": "Anthropic engineering blog index"
   },
   "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
-    "checked": "2026-12-31",
-    "sha256": "964fcf63082200b06937446d2276ab8839bbe1d7c02ff26ead447cb61f7b520f",
-    "snapshot": "guidance/snapshots/2026-12-03/www-anthropic-com-engineering-effective-context-engineering-for-ai-agents.txt",
+    "checked": "2027-01-01",
+    "sha256": "b969b8d0235f104438ee86dd2c03a6e7175decbc12a0b1f2fdee3479c3d28d91",
+    "snapshot": "guidance/snapshots/2027-01-01/www-anthropic-com-engineering-effective-context-engineering-for-ai-agents.txt",
     "title": "Effective context engineering for AI agents"
   }
 }
